@@ -1,0 +1,9 @@
+version = 0.1
+[default.deploy.parameters]
+stack_name = "toll-rate-checker"
+resolve_s3 = true
+s3_prefix = "toll-rate-checker"
+region = "us-east-2"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+image_repositories = ["RateChildFunction=733039644904.dkr.ecr.us-east-2.amazonaws.com/tollratechecker3c2807a5/ratechildfunction5018410erepo"]

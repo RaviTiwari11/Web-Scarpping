@@ -1,0 +1,10 @@
+list(include('config'))
+---
+config:
+  id: int(required=True)
+  region: str(required=True)
+  country: str(required=True)
+  area_id: int(required=False)
+  s3_root: str(required=True)
+  gsheet_title: str(required=True)
+  gsheet_name: str(required=True)

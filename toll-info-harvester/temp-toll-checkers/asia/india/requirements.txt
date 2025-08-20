@@ -1,0 +1,9 @@
+aiohttp==3.9.2
+beautifulsoup4==4.12.3
+boto3==1.28.48
+gspread==6.1.0
+pandas==1.5.3
+Requests==2.31.0
+google-auth==2.22.0
+lxml
+numpy==1.26.4

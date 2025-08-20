@@ -1,0 +1,6 @@
+{
+    "AWS_BUCKET_NAME": "dzone-data",
+    "KML_PATH": "https://onemotoring.lta.gov.sg/mapapp/kml/erp-kml/erp-kml-0.kml",
+    "LINK": "https://datamall.lta.gov.sg/mapapp/pages/ddls/1_ddl.html",
+    "WEBHOOK_URL": "https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=ivXU99rCczNKvS7cjcwuqL2E3js-6hfFvRBHEdk3ZmU"
+  }

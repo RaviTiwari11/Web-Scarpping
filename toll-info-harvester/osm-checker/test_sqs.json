@@ -1,0 +1,9 @@
+﻿{
+  "id": 49,
+  "region": "europe",
+  "country": "Montenegro",
+  "area_id": 53296,
+  "s3_root": "osm-checker-data/europe",
+  "gsheet_title": "osm-checker-logs",
+  "gsheet_name": "logs"
+}

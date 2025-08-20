@@ -1,0 +1,42 @@
+us_canada:
+  config_path: region_configs/config_us_canada.yml
+  cron_string: 30 09 * * *
+  s3_root: toll-checker-data/north_america
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: rate-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA4IdjFPs/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=KmpUbPErnXJt54N47fes_HXOestV2FmTXX_xy2o9Ebo
+north_america:
+  config_path: region_configs/config_north_america.yml
+  cron_string: 30 11 * * *
+  s3_root: toll-checker-data/north_america
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: rate-logs-other-countries
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w
+europe:
+  config_path: region_configs/config_europe.yml
+  cron_string: 30 02 * * *
+  s3_root: toll-checker-data/europe
+  gsheet_title: toll-checker-logs-europe
+  gsheet_name: rate-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w
+asia:
+  config_path: region_configs/config_asia.yml
+  cron_string: 30 22 * * *
+  s3_root: toll-checker-data/asia
+  gsheet_title: toll-checker-logs-asia
+  gsheet_name: rate-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w
+latin_america:
+  config_path: region_configs/config_latin_america.yml
+  cron_string: 30 07 * * *
+  s3_root: toll-checker-data/latin_america
+  gsheet_title: toll-checker-logs-latin-america
+  gsheet_name: rate-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w
+africa:
+  config_path: region_configs/config_africa.yml
+  cron_string: 30 00 * * *
+  s3_root: toll-checker-data/africa
+  gsheet_title: toll-checker-logs-africa
+  gsheet_name: rate-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w

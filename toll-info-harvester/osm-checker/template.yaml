@@ -1,0 +1,83 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  sam-app
+
+  Sample SAM Template for sam-app
+
+# More info about Globals: https://github.com/awslabs/serverless-application-model/blob/master/docs/globals.rst
+# Globals:
+#   Function:
+#     MemorySize: 512
+
+Resources:
+  OSMDependencyLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      LayerName: osm-checher-dependencies
+      CompatibleArchitectures:
+        - x86_64
+      CompatibleRuntimes:
+        - python3.10
+      ContentUri: dependencies_layer/
+
+  OSMParentFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      CodeUri: parent_handler/
+      Timeout: 500
+      FunctionName: osm-checker-main
+      PackageType: Zip
+      Handler: app.parent_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref OSMDependencyLayer
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - lambda:InvokeFunction
+              Resource:
+                - !GetAtt OSMChildFunction.Arn
+      Events:
+        ScheduleEvent:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 01 * * ? *)
+
+  OSMChildFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      FunctionName: osm-checker-child
+      CodeUri: ./child_handler/
+      Timeout: 900
+      PackageType: Zip
+      MemorySize: 2048
+      Handler: app.child_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref OSMDependencyLayer
+      ReservedConcurrentExecutions: 1
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:GetObject
+                - s3:PutObject
+              Resource:
+                - arn:aws:s3:::dzone-data/*
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:ListBucket
+              Resource:
+                - arn:aws:s3:::dzone-data
+      Environment:
+        Variables:
+          GSHEET_CREDS: "{{resolve:ssm:/dzone/GSHEET_CREDS}}"

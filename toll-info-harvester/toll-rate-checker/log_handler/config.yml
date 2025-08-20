@@ -1,0 +1,36 @@
+us_canada:
+  cron_string: 00 11 * * *
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: rate-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/1Todf1Cv4i3lLdaulNaYph-pS3QZQ9-XEECWf9vnbG-Q/edit#gid=0
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk
+north_america:
+  cron_string: 00 13 * * *
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: rate-logs-other-countries
+  gsheet_link: https://docs.google.com/spreadsheets/d/1Todf1Cv4i3lLdaulNaYph-pS3QZQ9-XEECWf9vnbG-Q/edit#gid=333843402
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk
+europe:
+  cron_string: 00 04 * * *
+  gsheet_title: toll-checker-logs-europe
+  gsheet_name: rate-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/1exQquhgskPWOQgTWSVvMOXNjFBG8j7mfvN7WW8p-OkY/edit#gid=0
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk
+asia:
+  cron_string: 00 00 * * *
+  gsheet_title: toll-checker-logs-asia
+  gsheet_name: rate-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/117pFn_S43dD575XnDcKYvyzzZUVq37pUR4u7rJTMuSo/edit#gid=0
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk
+latin_america:
+  cron_string: 00 09 * * *
+  gsheet_title: toll-checker-logs-latin-america
+  gsheet_name: rate-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/11WbxgcNHUbSiFzp-t69ddZg3GTKzZ8Z_pkTgfappL4E/edit#gid=0
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk
+africa:
+  cron_string: 00 02 * * *
+  gsheet_title: toll-checker-logs-africa
+  gsheet_name: rate-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/1bQgeYRLmDwrMRK6wAkgWUf8Lk-gknRLGu44N6QW5U5c/edit?gid=0#gid=0
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAf-b7qFM/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=rJZ_BuD2fOhh5zzqUyvkHTUaorQHUp2J3ZyivlyfDxk

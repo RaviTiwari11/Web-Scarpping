@@ -1,0 +1,20 @@
+north_america:
+  s3_root: location-checker-data/north_america
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: location-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA4IdjFPs/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=KmpUbPErnXJt54N47fes_HXOestV2FmTXX_xy2o9Ebo
+europe:
+  s3_root: location-checker-data/europe
+  gsheet_title: toll-checker-logs-europe
+  gsheet_name: location-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAA2fcBc1w/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=deu_T3sXNRfi8S3E-io6BAuRT99uMLSbedO2gg8Rg_w
+asia:
+  s3_root: location-checker-data/asia
+  gsheet_title: toll-checker-logs-asia
+  gsheet_name: location-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAGK070ck/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=8NP-gW3Gei97ZxiPJFojIk6qxXMTfhk95OjDN2T3rcY
+latin_america:
+  s3_root: location-checker-data/latin_america
+  gsheet_title: toll-checker-logs-latin-america
+  gsheet_name: location-logs
+  gchat_link: https://chat.googleapis.com/v1/spaces/AAAAnV01gIU/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=hBF12H8yezbJf4l7FBJeO96CyoFN9NAazszvy6Lc0Yg

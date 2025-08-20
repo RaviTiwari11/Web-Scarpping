@@ -1,0 +1,16 @@
+north_america:
+  gsheet_title: toll-checker-logs-north-america
+  gsheet_name: location-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/1Todf1Cv4i3lLdaulNaYph-pS3QZQ9-XEECWf9vnbG-Q/edit#gid=865206525
+europe:
+  gsheet_title: toll-checker-logs-europe
+  gsheet_name: location-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/1exQquhgskPWOQgTWSVvMOXNjFBG8j7mfvN7WW8p-OkY/edit#gid=2091503988
+asia:
+  gsheet_title: toll-checker-logs-asia
+  gsheet_name: location-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/117pFn_S43dD575XnDcKYvyzzZUVq37pUR4u7rJTMuSo/edit#gid=25711685
+latin_america:
+  gsheet_title: toll-checker-logs-latin-america
+  gsheet_name: location-logs
+  gsheet_link: https://docs.google.com/spreadsheets/d/11WbxgcNHUbSiFzp-t69ddZg3GTKzZ8Z_pkTgfappL4E/edit#gid=1233394719

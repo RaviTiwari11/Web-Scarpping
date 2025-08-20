@@ -1,0 +1,2 @@
+\copy public.toll_data_latin_america_2024_05_09 FROM '/Users/ganeshbhardwaj/Library/CloudStorage/GoogleDrive-ganeshrbhardwaj@mapup.ai/Shared drives/data-latin-america/02-final/2024-05-09/toll-data-latin-america.csv' delimiter ',' CSV HEADER ENCODING 'UTF8';
+\copy tg_geofences.geo_fence_latin_america_2024_03_18 FROM '/Users/ganeshbhardwaj/Library/CloudStorage/GoogleDrive-ganeshrbhardwaj@mapup.ai/Shared drives/data-latin-america/02-final/2024-03-18/geo-fence-latin-america.csv' delimiter ',' CSV HEADER ENCODING 'UTF8';

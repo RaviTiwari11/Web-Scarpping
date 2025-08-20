@@ -1,0 +1,4394 @@
+- id: 1
+  country: Chile
+  road_name: Acceso_Nororiente
+  url_params:
+    url: https://www.autopistanororiente.cl/tarifas/#tab_cuatro
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-23"]/div/section/div/div[2]/p[1]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 2
+  country: Chile
+  road_name: Acceso_Vial_AMB
+  url_params:
+    url: https://www.accesovialamb.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-11"]/div/section/div/div[2]/p[1]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 3
+  country: Chile
+  road_name: Autopista Central
+  url_params:
+    url: https://www.autopistacentral.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="primary"]/section[2]/div/div/div[2]/div[6]/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 4
+  country: Chile
+  road_name: Autopista del Itata
+  url_params:
+    url: https://www.autopistadelitata.cl/peaje-agua-amarilla.htm
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 5
+  country: Chile
+  road_name: Autopista del Itata-Rafael
+  url_params:
+    url: https://www.autopistadelitata.cl/peaje-rafael.htm
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 6
+  country: Chile
+  road_name: Autopista del Itata-New Village
+  url_params:
+    url: https://www.autopistadelitata.cl/peaje-nueva-aldea.htm
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 7
+  country: Chile
+  road_name: Autopista del Sol
+  url_params:
+    url: https://www.autopistaruta78.cl/tarifas
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="nav-tarifas2024"]/div[1]/div[1]/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 8
+  country: Chile
+  road_name: Autopista los Andes
+  url_params:
+    url: https://www.autopistalosandes.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="primary"]/section[2]/div/div/div[2]/div[4]/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 9
+  country: Chile
+  road_name: Autopista Los Libertadores
+  url_params:
+    url: https://www.autopistaloslibertadores.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="primary"]/section[2]/div/div/div[2]/div[5]/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 10
+  country: Chile
+  road_name: Autopista Vespucio Sur
+  url_params:
+    url: https://www.vespuciosur.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-11"]/div/section/div/div[2]/p[1]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 11
+  country: Chile
+  road_name: Autopista Vespucio Norte Express
+  url_params:
+    url: https://www.vespucionorte.cl/Home/Tarifas
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/div[1]/div/div[3]/div[1]/div[5]/div/div/div/div/div/div/div/div[2]/a
+      slug: https://www.vespucionorte.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 12
+  country: Chile
+  road_name: Tunel-San-Cristobal
+  url_params:
+    url: https://www.tunelsancristobal.cl/Home/Tarifas
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/div[1]/div/div[3]/div[1]/div[5]/div/div/div/div/div/div/div/div[2]/a
+      slug: https://www.tunelsancristobal.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 13
+  country: Chile
+  road_name: Tunel El Melon
+  url_params:
+    url: https://tunelelmelon.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 14
+  country: Chile
+  road_name: Ruta_Interportuaria
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-transversales.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ3"]/div/div/div/table/tbody/tr[12]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 15
+  country: Chile
+  road_name: Ruta F-20
+  url_params:
+    url: https://canopsa.cl/peajes-y-tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 17
+  country: Chile
+  road_name: Autopistas de Antofagasta
+  url_params:
+    url: https://autopistasdeantofagasta.cl/home/index.php/tarifas
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="mx_wrapper"]/main/div/article/p[3]/img
+      slug: https://autopistasdeantofagasta.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 18
+  country: Chile
+  road_name: Autopistas del Desierto
+  url_params:
+    url: https://rdeldesierto.cl/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-1078"]/section/div/figure/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 19
+  country: Chile
+  road_name: Autovia_Santiago_Lampa
+  url_params:
+    url: https://www.autoviasantiagolampa.cl/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="home-principal"]/div/div[1]/ul/li[3]/a
+      slug: https://www.autoviasantiagolampa.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 20
+  country: Chile
+  road_name: Costanera Norte
+  url_params:
+    url: https://web.costaneranorte.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-12"]/div/section/div/div[2]/p[1]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 21
+  country: Chile
+  road_name: Pacific Route 68
+  url_params:
+    url: https://www.rutasdelpacifico.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="primary"]/section[2]/div/div/div[2]/div[4]/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 22
+  country: Chile
+  road_name: Ruta_43
+  url_params:
+    url: https://www.rutadellimari.cl/tarifa-de-peaje/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-4733"]/section/div/figure/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 23
+  country: Chile
+  road_name: Ruta_160
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-transversales.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ3"]/div/div/div/table/tbody/tr[14]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 24
+  country: Chile
+  road_name: Litoral Central
+  url_params:
+    url: https://www.litoralcentral.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Cuadro de tarifas")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 25
+  country: Argentina
+  road_name: Corredor VII
+  url_params:
+    url: https://autopista.santafe.gov.ar/cuadro.php
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 27
+  country: Brazil
+  road_name: AutoBAn
+  url_params:
+    url: https://rodovias.grupoccr.com.br/autoban/servicos/calcular-pedagio/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 29
+  country: Brazil
+  road_name: Nascentes das gerais
+  url_params:
+    url: https://melhoresrodovias.org.br/tarifas-de-pedagio/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="content"]/div/div[1]/section[2]/div/div[1]/div/div[3]/div/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 30
+  country: Brazil
+  road_name: MSVia
+  url_params:
+    url: https://www.msvia.com.br/tarifas
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[@class='card-text--body']
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 31
+  country: Brazil
+  road_name: Morro da Mesa
+  url_params:
+    url: https://morrodamesa.com.br/tarifas-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/section[2]/div/div/div/div[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 39
+  country: Brazil
+  road_name: Entrevias-P8-Florinea
+  url_params:
+    url: https://entrevias.com.br/viaje-conosco/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/main/section[2]/div/article/figure[2]/figure[4]/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 47
+  country: Brazil
+  road_name: EixoSP-saopedro-I
+  url_params:
+    url: https://eixosp.com.br/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'saopedro2')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 52
+  country: Brazil
+  road_name: EixoSP-Parapua
+  url_params:
+    url: https://eixosp.com.br/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/main/section[2]/div/article/figure/figure[13]/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 61
+  country: Uruguay
+  road_name: Ruta Interbalnearia
+  url_params:
+    url: https://www.gub.uy/ministerio-transporte-obras-publicas/politicas-y-gestion/tarifas
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 62
+  country: Uruguay
+  road_name: Puente Internacional
+  url_params:
+    url: https://caru.org.uy/nuevositio/peajes-y-tarjeta-vecinal/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="3421"]/div/div/div/section[2]/div[2]/div/div/section/div/div[2]/div/div[3]/div/div/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 64
+  country: Paraguay
+  road_name: Ruta 1
+  url_params:
+    url: https://mopc.gov.py/peajes/costo-peajes/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/p[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 65
+  country: Paraguay
+  road_name: Ruta-del-ese
+  url_params:
+    url: https://mopc.gov.py/peajes/costo-peajes/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/p[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 66
+  country: Paraguay
+  road_name: Ruta-NUEVO-5
+  url_params:
+    url: https://mopc.gov.py/peajes/costo-peajes/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/p[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 67
+  country: Paraguay
+  road_name: Ruta-NUEVO-7
+  url_params:
+    url: https://mopc.gov.py/peajes/costo-peajes/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/p[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 69
+  country: Brazil
+  road_name: Bahia Norte
+  url_params:
+    url: https://www.cbnorte.com.br/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div[3]/div/div[1]/div[2]/div[1]/div/div/div/div[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json   
+- id: 70
+  country: Brazil
+  road_name: Cart
+  url_params:
+    url: https://cartsp.com.br/viaje-conosco/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: false
+      verify: false 
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "TARIFAS-SITE-2024.jpg")]
+      attrs: src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 71
+  country: Brazil
+  road_name: CLN
+  url_params:
+    url: https://www.clnorte.com.br/tarifas.php
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 72
+  country: Brazil
+  road_name: CONCER
+  url_params:
+    url: https://www.concer.com.br/servicos/tabela-de-tarifas.aspx
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="aspnetForm"]/div[4]/div/div/div[2]/div/img
+      slug: https://www.concer.com.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 73
+  country: Brazil
+  road_name: ECOSUL
+  url_params:
+    url: https://www.ecosul.com.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'assets/ecosul/files/')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 74
+  country: Brazil
+  road_name: Ecovias
+  url_params:
+    url: https://www.ecovias.com.br/servicos/tarifas-pedagio
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 75
+  country: Chile
+  road_name: Los Lagos
+  url_params:
+    url: http://www.scloslagos.cl/tarifas
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 76
+  country: Chile
+  road_name: Chile Highway 5 norte- VALLENAR-CALDERA
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-ruta5norte.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ2"]/div/div/div/table/tbody/tr[1]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 77
+  country: Chile
+  road_name: Chile Highway 5 norte- SERENA-VALLENAR
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-ruta5norte.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ2"]/div/div/div/table/tbody/tr[2]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 78
+  country: Chile
+  road_name: Chile Highway 5 norte- VILOS-LASERENA
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-ruta5norte.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ2"]/div/div/div/table/tbody/tr[3]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 79
+  country: Chile
+  road_name: Chile Highway 5 norte- STGO-LOSVILOS
+  url_params:
+    url: https://concesiones.mop.gob.cl/peajesporticos/Paginas/valores-ruta5norte.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="WebPartWPQ2"]/div/div/div/table/tbody/tr[4]/td/a
+      slug: https://concesiones.mop.gob.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 80
+  country: Chile
+  road_name: Ruta del Canal
+  url_params:
+    url: http://www.rutadelcanal.cl/v2/index.php/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="t3-content"]/div[2]/article/section/p[2]/img
+      slug: http://www.rutadelcanal.cl/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 81
+  country: Ecuador
+  road_name: CVialco
+  url_params:
+    url: https://www.cvialco.com.ec/web/tarifas
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 82
+  country: Ecuador
+  road_name: Concesion Vial
+  url_params:
+    url: https://consurr7h.com/tarifas-y-pago-efectivo/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="pageid-1079"]/div/div[2]/p[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 83
+  country: Guyana
+  road_name: Berbice Bridge Tollbooth
+  url_params:
+    url: https://www.berbicebridge.com/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/content/div/section[6]/div[2]/div/div/div/div[2]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 84
+  country: Guyana
+  road_name: Demerara Bridge Tollbooth
+  url_params:
+    url: https://harbourbridge.gov.gy/tolls/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="content"]/div/div[1]/div[2]/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 85
+  country: Peru
+  road_name: IIRSA Sur-Section 1
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-sur-t1/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 86
+  country: Peru
+  road_name: IIRSA Sur-Section 3
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-sur-t3/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 87
+  country: Peru
+  road_name: IIRSA Sur-Section 4
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-sur-t4/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 88
+  country: Peru
+  road_name: IIRSA Sur-Section 5
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-sur-t5/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 89
+  country: Peru
+  road_name: Iirsa_norte
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-norte/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 91
+  country: Peru
+  road_name: Dv Quilca Dv Arequipa
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/dv-quilca-la-concordia/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 92
+  country: Peru
+  road_name: IIRSA_Centro_Tramo
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/iirsa-centro-t2/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 93
+  country: Peru
+  road_name: Red_Vial_6_Puente_Pucusana
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/red-vial-6/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 94
+  country: Peru
+  road_name: Ovalo
+  url_params:
+    url: https://consorcioccha.pe/tarifario/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-571"]/div/div/div/div/div[2]/div[1]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 95
+  country: Venezuela
+  road_name: Aragua
+  url_params:
+    url: https://www.cobremex.com/aragua/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 96
+  country: Venezuela
+  road_name: Barinas-LA CARAMUCA
+  url_params:
+    url: https://www.venvias.info.ve/nuestros-peajes.html
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="accordion-7c0e"]/div/div/table/tbody/tr[2]/td[2]/a
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 97
+  country: Brazil
+  road_name: RodoAnel
+  url_params:
+    url: https://www.rodoaneloeste.com.br/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="service-toll-13-63"]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 98
+  country: Brazil
+  road_name: Apasi
+  url_params:
+    url: https://apasi.com.br/pagina/tarifas
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 99
+  country: Chile
+  road_name: Ruta del Maule
+  url_params:
+    url: https://www.litoralcentral.cl/tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 100
+  country: Peru
+  road_name: Empalme_1B_ Buenos_Aires
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/buenos-aires-canchaque/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 101
+  country: Peru
+  road_name: Nuevo_Mocupe_Cayalti_Oyotun
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/mocupe-cayalti-oyotun/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 102
+  country: Peru
+  road_name: Autopista_del_Trujillo_Sullana
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/autopista-del-sol/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 6
+  loader_params:
+    type: json
+    ext: json
+- id: 103
+  country: Peru
+  road_name: Longitudinal_de_la_Sierra
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/longitudinal-sierra-tramo-2/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 104
+  country: Peru
+  road_name: Red_Vial_4_Pativilca_Santa
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/red-vial-4/
+    request_type: GET
+    kwargs:
+      selenium: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 5
+  loader_params:
+    type: json
+    ext: json
+- id: 105
+  country: Peru
+  road_name: Red_Vial_5 Ancon_Huacho
+  url_params:
+    url: https://www.ositran.gob.pe/anterior/carreteras/red-vial-5/
+    request_type: GET
+    kwargs:
+      selenium: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 4
+  loader_params:
+    type: json
+    ext: json
+- id: 106
+  country: Venezuela
+  road_name: Zulia - STONE POINT
+  url_params:
+    url: https://www.venvias.info.ve/tarifa-vigente.html?toll_id=ZUL001&name=Punta%20Piedra
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 109
+  country: Venezuela
+  road_name: Trujillo
+  url_params:
+    url: https://www.cobremex.com/trujillo/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 110
+  country: Venezuela
+  road_name: Invialca
+  url_params:
+    url: https://invialca.com/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="myModal"]/div/div/div[2]/img
+      slug: https://invialca.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 112
+  country: Brazil
+  road_name: Autopista Fernão Dias
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/fernao-dias/tarifas/tarifa-por-trecho/
+    request_type: GET
+    kwargs:
+      selenium: true
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 114
+  country: Brazil
+  road_name: Ecoponte
+  url_params:
+    url: https://www.ecoponte.com.br/condicoes-da-via
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="condition-toll"]/div[2]/ul[2]/li[9]/a
+      slug: https://wappstorge.blob.core.windows.net
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 115
+  country: Brazil
+  road_name: Nova Dutra
+  url_params:
+    url: https://rodovias.grupoccr.com.br/riosp/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'riosp/rodovias/pdf/')]
+      slug: https://rodovias.grupoccr.com.br
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 116
+  country: Brazil
+  road_name: EcoPistas
+  url_params:
+    url: https://www.ecopistas.com.br/servicos/tarifas-pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div/p[7]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 119
+  country: Brazil
+  road_name: Autopista Fluminense
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/fluminense/tarifas/tarifa-por-trecho/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 120
+  country: Brazil
+  road_name: Autopista Litoral Sul
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/litoral-sul/tarifas/tarifa-por-trecho/
+    request_type: GET
+    kwargs:
+      selenium: true
+      proxy: true
+      verify: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 121
+  country: Brazil
+  road_name: Autopista Planalto Sul
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/planalto-sul/tarifas/tarifa-por-trecho/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 122
+  country: Brazil
+  road_name: Régis Bittencourt
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/regis-bittencourt/tarifas/tarifa-por-trecho/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 123
+  country: Brazil
+  road_name: EGR Boa Vista
+  url_params:
+    url: https://www.egr.rs.gov.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, 'Tarifa Boa Vista')]
+      slug: https://www.egr.rs.gov.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 124
+  country: Brazil
+  road_name: EGR Gramado
+  url_params:
+    url: https://www.egr.rs.gov.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, 'Tarifas Gramado')]
+      slug: https://www.egr.rs.gov.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 125
+  country: Brazil
+  road_name: EGR Campo Bom
+  url_params:
+    url: https://www.egr.rs.gov.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[@alt='Tarifa C']
+      slug: https://www.egr.rs.gov.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 126
+  country: Brazil
+  road_name: EGR Coxilha
+  url_params:
+    url: https://www.egr.rs.gov.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, 'Tarifa Coxilha')]
+      slug: https://www.egr.rs.gov.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 127
+  country: Brazil
+  road_name: EGR Encantado
+  url_params:
+    url: https://www.egr.rs.gov.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, 'Tarifa Encantado')]
+      slug: https://www.egr.rs.gov.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 130
+  country: Colombia
+  road_name: Peaje-Electronicos - AcceNorte
+  url_params:
+    url: https://accenorte.com/peajes
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 131
+  country: Colombia
+  road_name: Peaje-Electronicos - Pipral - Naranjal
+  url_params:
+    url: https://coviandina.com/ubicacion-y-tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="block-gavias-facdori-content"]/div/div/div[2]/div/div/div/div/div/div/div/div[2]/div/div/div[2]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 132
+  country: Colombia
+  road_name: Peaje-Electronicos - GALAPA
+  url_params:
+    url: https://www.rutacostera.co/peajes/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/section[5]/div/div[1]/div/section/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 133
+  country: Colombia
+  road_name: Peaje-Electronicos - JUAN MINA
+  url_params:
+    url: https://www.rutacostera.co/peajes/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/section[5]/div/div[2]/div/section/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 134
+  country: Colombia
+  road_name: Peaje-Electronicos - MARAHUACO
+  url_params:
+    url: https://www.rutacostera.co/peajes/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/section[8]/div/div[1]/div/section/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 135
+  country: Colombia
+  road_name: Peaje-Electronicos - PUERTO COLOMBIA
+  url_params:
+    url: https://www.rutacostera.co/peajes/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/section[8]/div/div[2]/div/section/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 136
+  country: Colombia
+  road_name: Peaje-Electronicos - PAPYRI
+  url_params:
+    url: https://www.rutacostera.co/peajes/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[1]/div/section[9]/div/div[1]/div/section/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 137
+  country: Colombia
+  road_name: Peaje-Normales - Ocoa
+  url_params:
+    url: https://cllanos.co/tarifasdiferenciales
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      kwargs:
+      xpath: //*[@id="tab-one"]/div[2]/p[32]/img
+      slug: https://cllanos.co/tarifasdiferenciales
+  loader_params:
+    type: json
+    ext: json
+- id: 142
+  country: Colombia
+  road_name: Peaje-Normales - Guayabal
+  url_params:
+    url: https://cpanamericana.com.co/index.php/peajes
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 143
+  country: Colombia
+  road_name: Peaje-Normales - Villa Rica
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[3]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 144
+  country: Colombia
+  road_name: Peaje-Normales - Cencar
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[4]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 145
+  country: Colombia
+  road_name: Peaje-Normales - Cerrito
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[5]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 146
+  country: Colombia
+  road_name: Peaje-Normales - CIAT
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[6]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 147
+  country: Colombia
+  road_name: Peaje-Normales - Estambul
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[7]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 148
+  country: Colombia
+  road_name: Peaje-Normales - COROZAL
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=4
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 149
+  country: Colombia
+  road_name: Peaje-Normales - PAVAS (Trinidad I)
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=1
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 150
+  country: Colombia
+  road_name: Peaje-Normales - SANTAGUEDA
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=3
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 151
+  country: Colombia
+  road_name: Peaje-Normales - CIRCASIA
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=5
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 152
+  country: Colombia
+  road_name: Peaje-Normales - TARAPACA I
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=6
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 153
+  country: Colombia
+  road_name: Peaje-Normales - TARAPACA II
+  url_params:
+    url: https://autopistasdelcafe.com/peajes?peaje=7
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 154
+  country: Colombia
+  road_name: Corredor-Portuario
+  url_params:
+    url: https://sfconvias.co/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="post-60"]/div/div/div/section[4]/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 157
+  country: Colombia
+  road_name: Peaje-Normales-brisas
+  url_params:
+    url: https://altomagdalena.com.co/nuestros-peajes/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/section[2]/div/div[2]/div/div/div/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 158
+  country: Colombia
+  road_name: Peaje-Normales-cambao
+  url_params:
+    url: https://altomagdalena.com.co/nuestros-peajes/
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: true
+      verify: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/section[2]/div/div[1]/div/div/div/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 159
+  country: Colombia
+  road_name: Peaje-Normales-Guataqui
+  url_params:
+    url: https://altomagdalena.com.co/nuestros-peajes/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/section[2]/div/div[3]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 160
+  country: Colombia
+  road_name: Peaje-Normales-Chinauta
+  url_params:
+    url: https://viasumapaz.com/boletines-informativos/nuevas-tarifas-para-los-peajes-de-la-via-concesionada-bogota-girardot-para-el-ano-2022/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 161
+  country: Colombia
+  road_name: Peaje-Normales-Chusacá
+  url_params:
+    url: https://viasumapaz.com/boletines-informativos/nuevas-tarifas-para-los-peajes-de-la-via-concesionada-bogota-girardot-para-el-ano-2022/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 162
+  country: Colombia
+  road_name: Peaje-Normales-Puente-Laureano
+  url_params:
+    url: https://viajaporcolombia.com/peajes/barranquilla-santa-marta_281/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="rutaPeajes"]/div[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 163
+  country: Colombia
+  road_name: Peaje-Normales-de-Tasajera
+  url_params:
+    url: https://viajaporcolombia.com/peajes/barranquilla-santa-marta_281/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="rutaPeajes"]/div[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 164
+  country: Colombia
+  road_name: Peaje-Normales-Tucurinca
+  url_params:
+    url: https://yuma.com.co/peajes-y-tarifas/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/article/div/div/div/div[3]/div/figure/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 165
+  country: Colombia
+  road_name: Peaje-Normales-rutas-del-valle
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[3]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 166
+  country: Colombia
+  road_name: Peaje-Normales-rutas-del-valle-cencar
+  url_params:
+    url: https://rutasdelvalle.co/21-3peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-5090"]/div/div[1]/div/section[4]/div/div/div/section/div/div[2]/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 168
+  country: Colombia
+  road_name: Peaje-Normales-concesiondelsisga
+  url_params:
+    url: https://www.concesiondelsisga.com.co/?page_id=1268
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json 
+- id: 169
+  country: Colombia
+  road_name: Peaje-concesionla-pintada
+  url_params:
+    url: https://concesionlapintada.com/tarifasypesos
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 170
+  country: Colombia
+  road_name: Peaje-Los Cauchos-rutaalsur
+  url_params:
+    url: https://rutaalsur.co/Principal/peajes/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-section"]/div/div/div/div/div/section[5]/div/div/div/section/div/div/div/div[4]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 171
+  country: Colombia
+  road_name: PUERTO BERRÍO
+  url_params:
+    url: https://www.autopistamagdalena.com.co/tarifas/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="content"]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 175
+  country: Argentina
+  road_name: Corredor I Fernández
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[1]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 176
+  country: Argentina
+  road_name: Corredor I La Florida
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[1]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 177
+  country: Argentina
+  road_name: Corredor I Molle Yaco
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[1]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 178
+  country: Argentina
+  road_name: Corredor I Cabeza de Buey
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[1]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 179
+  country: Argentina
+  road_name: Corredor II Junín
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[2]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 180
+  country: Argentina
+  road_name: Corredor III Colonia Victoria
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[3]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 181
+  country: Argentina
+  road_name: Corredor III Santa Ana
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[3]/div[6]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 182
+  country: Argentina
+  road_name: Corredor III Ituzaingó
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[3]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 183
+  country: Argentina
+  road_name: Corredor III Riachuelo
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[3]/div[5]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 184
+  country: Argentina
+  road_name: Corredor III Gral. Belgrano
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[6]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 185
+  country: Argentina
+  road_name: Corredor III Makallé
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[3]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 186
+  country: Argentina
+  road_name: Corredor IV Larena
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[4]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 187
+  country: Argentina
+  road_name: Corredor IV Solís
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[4]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 188
+  country: Argentina
+  road_name: Corredor IV Venado Tuerto
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[4]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 189
+  country: Argentina
+  road_name: Corredor IV Sampacho
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[4]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 190
+  country: Argentina
+  road_name: Corredor V San Vicente
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[5]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 191
+  country: Argentina
+  road_name: Corredor V Ceres
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[5]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 192
+  country: Argentina
+  road_name: Corredor V Franck
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[5]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 193
+  country: Argentina
+  road_name: Corredor V Devoto
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[5]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 194
+  country: Argentina
+  road_name: Corredor VI Zárate
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[6]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 195
+  country: Argentina
+  road_name: Corredor VI Gral. Lagos
+  url_params:
+    url: https://corredoresvialessa.com.ar/es/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //li[contains(@alt, 'Corredor VI.') and contains(@name, 'Gral. Lagos')]
+      attrs: rel
+      slug: https://corredoresvialessa.com.ar/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 196
+  country: Argentina
+  road_name: Corredor VI Carcarañá
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[6]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 197
+  country: Argentina
+  road_name: Corredor VI James Craik
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[6]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 198
+  country: Argentina
+  road_name: Corredor VII Vasconia
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[7]/div[5]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 199
+  country: Argentina
+  road_name: Corredor VII Uribelarrea
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[7]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 200
+  country: Argentina
+  road_name: Corredor VII Hinojo
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[7]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 201
+  country: Argentina
+  road_name: Corredor VII El Dorado
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[7]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 202
+  country: Argentina
+  road_name: Corredor VII Cañuelas
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[7]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 203
+  country: Argentina
+  road_name: Corredor VIII Villa Espil
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[8]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 204
+  country: Argentina
+  road_name: Corredor VIII Vicuña Mackenna
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[8]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 205
+  country: Argentina
+  road_name: Corredor VIII La paz
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[8]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 206
+  country: Argentina
+  road_name: Corredor VIII Junín
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[8]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 207
+  country: Argentina
+  road_name: Corredor IX Riccheri
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[6]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 208
+  country: Argentina
+  road_name: Corredor IX Donovan
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 209
+  country: Argentina
+  road_name: Corredor IX Boulogne Sur Mer
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 210
+  country: Argentina
+  road_name: Corredor IX Mercado Central
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[4]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 211
+  country: Argentina
+  road_name: Corredor IX Monte Grande
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[5]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 212
+  country: Argentina
+  road_name: Corredor IX Ezeiza
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 213
+  country: Argentina
+  road_name: Corredor IX Tristán Suárez
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[9]/div[7]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 214
+  country: Argentina
+  road_name: Corredor X Trenque Lauquen
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[10]/div[3]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 215
+  country: Argentina
+  road_name: Corredor X Olivera
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[10]/div[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 216
+  country: Argentina
+  road_name: Corredor X 9 de Julio
+  url_params:
+    url: https://corredoresvialessa.com.ar/tramos-viales
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="cuadrosTarifarios"]/div[1]/div[10]/div[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 217
+  country: Argentina
+  road_name: Au Camino del Buen Ayre
+  url_params:
+    url: https://www.ceamse.gov.ar/camino-del-buen-ayre/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div/div/div/div/div/div/div/section[7]/div/div/div/div[1]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 218
+  country: Argentina
+  road_name: Aubasa
+  url_params:
+    url: https://aubasa.com.ar/tarifas-aubasa/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 219
+  country: Argentina
+  road_name: Ausa
+  url_params:
+    url: https://www.ausa.com.ar/sections/tarifas.html
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 220
+  country: Argentina
+  road_name: Corredor 18
+  url_params:
+    url: https://www.crusa.com.ar/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      proxy: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 221
+  country: Argentina
+  road_name: Au. Rosario Sta Fe
+  url_params:
+    url: https://autopista.santafe.gov.ar/cuadro.php
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 223
+  country: Argentina
+  road_name: Weblinks - Tunel Subfluvial
+  url_params:
+    url: https://www.tunelsubfluvial.gov.ar/tarifas/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="mk-page-id-6098"]/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 224
+  country: Argentina
+  road_name: Weblinks - Las Cuevas
+  url_params:
+    url: https://www.argentina.gob.ar/obras-publicas/vialidad-nacional/mas-sobre-nosotros/tarifas-tunel-internacional-cristo-redentor-0
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 225
+  country: Argentina
+  road_name: Weblinks - Ruta
+  url_params:
+    url: https://caminosdelassierras.com.ar/tarifario/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="main"]/div/section[2]/div/div/div/div/div/figure/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 226
+  country: Brazil
+  road_name: Autopista Intervias - Araras
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/araras/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 227
+  country: Brazil
+  road_name: Autopista Intervias - Descalvado
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/descalvado/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 228
+  country: Brazil
+  road_name: Autopista Intervias - Engenheiro Coelho
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/engenheiro-coelho/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 229
+  country: Brazil
+  road_name: Autopista Intervias - Iracemapolis
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/iracemapolis/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 230
+  country: Brazil
+  road_name: Autopista Intervias - Leme
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/leme/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 231
+  country: Brazil
+  road_name: Autopista Intervias - Mogi Mirim
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/mogi-mirim/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 232
+  country: Brazil
+  road_name: Autopista Intervias - Pirassununga
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/pirassununga/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 233
+  country: Brazil
+  road_name: Autopista Intervias - Rio Claro
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/rio-claro/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 234
+  country: Brazil
+  road_name: Autopista Intervias - Santa cruz das palmeiras
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/intervias/tarifas/tarifa-por-trecho/santa-cruz-das-palmeiras/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 235
+  country: Brazil
+  road_name: Autopista Viapaulista - Batatais
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/batatais/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 236
+  country: Brazil
+  road_name: Autopista Viapaulista - Boa esperanca do sul
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/boa-esperanca-do-sul/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 237
+  country: Brazil
+  road_name: Autopista Viapaulista - Botucatu
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/botucatu/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 238
+  country: Brazil
+  road_name: Autopista Viapaulista - Coronel macedo
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/coronel-macedo/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 239
+  country: Brazil
+  road_name: Autopista Viapaulista - Guatapara
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/guatapara/
+    request_type: GET
+    kwargs:
+      selenium: true
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 240
+  country: Brazil
+  road_name: Autopista Viapaulista - Itai
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/itai/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 241
+  country: Brazil
+  road_name: Autopista Viapaulista - Jahu
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/jahu/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 242
+  country: Brazil
+  road_name: Autopista Viapaulista - Restinga
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/restinga/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 243
+  country: Brazil
+  road_name: Autopista Viapaulista - Santa rita do passa quatro
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/santa-rita-do-passa-quatro/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 244
+  country: Brazil
+  road_name: Autopista Viapaulista - Sao carlos
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/sao-carlos/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 245
+  country: Brazil
+  road_name: Autopista Viapaulista - Sao simao
+  url_params:
+    url: https://www.arteris.com.br/nossas-rodovias/viapaulista/tarifas/tarifa-por-trecho/sao-simao/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 246
+  country: Brazil
+  road_name: Colinas
+  url_params:
+    url: https://melhoresrodovias.org.br/tarifas-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="content"]/div/div/section[2]/div/div[1]/div/div[3]/div/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 247
+  country: Brazil
+  road_name: Concef
+  url_params:
+    url: https://concefsa.com.br/nossas-tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/div[2]/div[6]/div/div/div[3]/div/div[2]/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 248
+  country: Brazil
+  road_name: Eco rio minas
+  url_params:
+    url: https://www.ecoriominas.com.br/servicos/tarifas-de-pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div[1]/p[1]/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 249
+  country: Brazil
+  road_name: Ecovias do araguaia
+  url_params:
+    url: https://www.ecoviasdoaraguaia.com.br/servicos/tarifas-de-pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div[2]/p/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 250
+  country: Brazil
+  road_name: Guaruja
+  url_params:
+    url: https://costanorte.com.br/balsas/santos-guaruja
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/div/div[1]/div[2]/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 251
+  country: Brazil
+  road_name: Rodovia do aco
+  url_params:
+    url: https://www.rodoviadoaco.com.br/tarifas
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 252
+  country: Brazil
+  road_name: Rodovias Transbrasiliana
+  url_params:
+    url: https://triunfotransbrasiliana.com.br/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 253
+  country: Brazil
+  road_name: Rota de santa maria
+  url_params:
+    url: https://rotadesantamaria.com.br/pracas-de-pedagio
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 254
+  country: Brazil
+  road_name: Rota do attlantico
+  url_params:
+    url: https://www.rotadoatlantico.com.br/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 255
+  country: Brazil
+  road_name: Rota do oeste
+  url_params:
+    url: https://novarotadooeste.com.br/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 256
+  country: Brazil
+  road_name: Rota dos coqueiros
+  url_params:
+    url: https://www.rotadoscoqueiros.com.br/tarifas
+    request_type: GET
+    kwargs:
+      selenium: true
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 257
+  country: Brazil
+  road_name: Rota dos graos
+  url_params:
+    url: https://rotadosgraos130.com.br/tarifas
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(src, "70153f2060714232b5bc8866c24596bc.png")]
+      attrs: src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 258
+  country: Brazil
+  road_name: Spmar-1 
+  url_params:
+    url: https://www.spmar.com.br/web/pedagios/tarifas-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div/div/div[3]/div/div/figure[2]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 259
+  country: Brazil
+  road_name: Spmar-2
+  url_params:
+    url: https://www.spmar.com.br/web/pedagios/tarifas-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div/div/div[3]/div/div/figure[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 260
+  country: Brazil
+  road_name: SPS
+  url_params:
+    url: https://www.ager.mt.gov.br/web/AGER/pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_g9uWpm3NieLR"]/div/div[2]/div/div/div/table/tbody/tr[5]/td[6]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 261
+  country: Brazil
+  road_name: Tamoios
+  url_params:
+    url: https://www23.concessionariatamoios.com.br/para-voce/pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="page"]/div/div[2]/h2[1]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 262
+  country: Brazil
+  road_name: Tebe
+  url_params:
+    url: https://tebe.com.br/tarifas-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 263
+  country: Brazil
+  road_name: Via Araucaria
+  url_params:
+    url: https://viaaraucaria.com.br/viaje-conosco/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 264
+  country: Brazil
+  road_name: Via Bahia
+  url_params:
+    url: https://www.viabahiasa.com.br/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 265
+  country: Brazil
+  road_name: Via Brasil
+  url_params:
+    url: https://mt100.com.br/tarifas-e-formas-de-pagamento/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-749"]/div/section[3]/div/div/div/div[2]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 266
+  country: Brazil
+  road_name: Via Brasil-320
+  url_params:
+    url: https://mt320.com.br/tarifas-e-formas-de-pagamento/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="gallery-1"]/figure/div/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 267
+  country: Brazil
+  road_name: Via Brasil BR-163
+  url_params:
+    url: https://www.viabrasilbr163.com.br/nossos-servicos/tarifas-de-pedagio
+    request_type: GET
+    kwargs:
+      verify: false
+      proxt: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="top"]/main/section/div/div/div[2]/article/div/p[6]/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 268
+  country: Brazil
+  road_name: Via Brasil MT-246
+  url_params:
+    url: https://mt246.com.br/tarifas-e-formas-de-pagamento/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-749"]/div/section[3]/div/div/div/div[2]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 269
+  country: Brazil
+  road_name: Via Nortesul Rodovias
+  url_params:
+    url: https://vianortesulrodovias.com.br/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      proxy: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-390"]/div/div/section[2]/div/div/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 270
+  country: Brazil
+  road_name: Via Rio
+  url_params:
+    url: https://viario.com.br/tarifas-do-pedagio.php
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 271
+  country: Brazil
+  road_name: Via-Rondon
+  url_params:
+    url: https://www.viarondon.com.br/
+    request_type: GET
+    kwargs:
+      verify: false
+      proxy: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/section[3]/div[2]/div/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 272
+  country: Brazil
+  road_name: Way-112
+  url_params:
+    url: https://way112.com.br/servicos/pedagios-e-tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/section[4]/div/div[1]/div/div[2]/div/div/div/section/div/div/div/div/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 273
+  country: Brazil
+  road_name: Way-306
+  url_params:
+    url: https://www.way306.com.br/servicos/pedagios-e-tarifas
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[3]/div[1]/p/img
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 274
+  country: Brazil
+  road_name: CCR-Riosp
+  url_params:
+    url: https://rodovias.grupoccr.com.br/riosp/freeflow/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="block_accordionCCR-4c401b1219"]/article[7]/dl/div[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 275
+  country: Brazil
+  road_name: CCR-Spvias
+  url_params:
+    url: https://rodovias.grupoccr.com.br/spvias/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="downloadBtnID"]
+      slug: https://rodovias.grupoccr.com.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 276
+  country: Brazil
+  road_name: CCR-Via Lagos
+  url_params:
+    url: https://rodovias.grupoccr.com.br/vialagos/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="downloadBtnID"]
+      slug: https://rodovias.grupoccr.com.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 277
+  country: Brazil
+  road_name: CCR-Via oeste
+  url_params:
+    url: https://rodovias.grupoccr.com.br/viaoeste/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="downloadBtnID"]
+      slug: https://rodovias.grupoccr.com.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 278
+  country: Brazil
+  road_name: CCR-Viacosteira
+  url_params:
+    url: https://rodovias.grupoccr.com.br/viacosteira/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="cmp-interestPoints"]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 279
+  country: Brazil
+  road_name: CCR-Viasul
+  url_params:
+    url: https://rodovias.grupoccr.com.br/viasul/servicos/calcular-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="downloadBtnID"]
+      slug: https://rodovias.grupoccr.com.br/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 280
+  country: Brazil
+  road_name: Der
+  url_params:
+    url: https://www.der.sp.gov.br/WebSite/MalhaRodoviaria/ValoresPedagio.aspx
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="aspnetForm"]/div[4]/div/div[3]/div[2]/div/table/tbody/tr/td[5]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 281
+  country: Brazil
+  road_name: EPR sul de minas
+  url_params:
+    url: https://eprsuldeminas.com.br/tarifa-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/div[1]/div/div[1]/div/div[3]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 282
+  country: Brazil
+  road_name: EPR Triangulo
+  url_params:
+    url: https://eprtriangulo.com.br/tarifa-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[2]/div[1]/div/div[3]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 283
+  country: Brazil
+  road_name: Intervias
+  url_params:
+    url: https://www.mt242.com.br/noticia/index/conheca-nossas-tarifas/4
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[6]/div/div/div/div[6]/div/div[2]/div/div/div[2]/div/img
+      slug: https://www.mt242.com.br
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 285
+  country: Brazil
+  road_name: Municipal - Bueno de Andrada
+  url_params:
+    url: https://www.araraquara.sp.gov.br/servicos/guia-de-servicos/desenvolvimento-urbano/pedagio-de-bueno-de-andrada
+    request_type: GET
+    kwargs:
+      verify: false
+      proxy: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/section/div/div/main/p[15]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 286
+  country: Brazil
+  road_name: Renovias Triangulo do Sol
+  url_params:
+    url: https://melhoresrodovias.org.br/tarifas-de-pedagio/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+      proxy: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="content"]/div/div/section[2]/div/div[1]/div/div[3]/div/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 287
+  country: Brazil
+  road_name: Rodovia da mudanca
+  url_params:
+    url: https://rodoviadamudancamt449.com.br/#/rodovias
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="content"]/div[2]/div[3]/div[2]/p[7]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 289
+  country: Brazil
+  road_name: Rota 116
+  url_params:
+    url: https://www.rota116.com.br/tarifas
+    request_type: GET
+    kwargs:
+      verify: false
+      proxy: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main/section[2]/div/aside/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 291
+  country: Brazil
+  road_name: TPA-bombinhas
+  url_params:
+    url: https://www.tpabombinhas.com.br/#/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="tarifa"]/div/div/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 292
+  country: Chile
+  road_name: Américo-Vespucio-Oriente
+  url_params:
+    url: https://www.avo.cl/contenido/36/tarifas
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/section/div/div/div/p[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 293
+  country: Chile
+  road_name: Ruta de la Araucanía-1 
+  url_params:
+    url: https://www.rutaaraucania.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 294
+  country: Chile
+  road_name: Ruta de la Araucanía-2
+  url_params:
+    url: https://www.rutaaraucania.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 295
+  country: Chile
+  road_name: Ruta de la Araucanía-3
+  url_params:
+    url: https://www.rutaaraucania.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[4]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 296
+  country: Chile
+  road_name: Ruta de la Madera
+  url_params:
+    url: https://vialidad.mop.gob.cl/productosyservicios/Paginas/PeajesFiscales.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 297
+  country: Chile
+  road_name: Ruta de los Ríos-1
+  url_params:
+    url: https://www.rutarios.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 298
+  country: Chile
+  road_name: Ruta de los Ríos-2
+  url_params:
+    url: https://www.rutarios.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 299
+  country: Chile
+  road_name: Ruta de los Ríos-3
+  url_params:
+    url: https://www.rutarios.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[4]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 300
+  country: Chile
+  road_name: Ruta del Maipo-1
+  url_params:
+    url: https://www.rutamaipo.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 301
+  country: Chile
+  road_name: Ruta del Maipo-2
+  url_params:
+    url: https://www.rutamaipo.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 302
+  country: Chile
+  road_name: Ruta del Maipo-3
+  url_params:
+    url: https://www.rutamaipo.cl/tarifas/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[3]/div/section[4]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 303
+  country: Peru
+  road_name: Dv.Quilca_Dv.Arequipa
+  url_params:
+    url: https://covinca.co/servicio/peajes/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 304
+  country: Peru
+  road_name: Metropolitan Lima
+  url_params:
+    url: https://rutasdelima.pe/peajes-y-tarifas/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "tarifario-2024.jpg")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 305
+  country: Ecuador
+  road_name: Concegua
+  url_params:
+    url: https://www.tagexpress.club/tarifas
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 306
+  country: Venezuela
+  road_name: Cobremex-Anzoategui
+  url_params:
+    url: https://www.cobremex.com/anzoategui/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 307
+  country: Venezuela
+  road_name: Cobremex-Yaracuy
+  url_params:
+    url: https://www.cobremex.com/yaracuy/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 308
+  country: Venezuela
+  road_name: Cobremex-Caracas
+  url_params:
+    url: https://www.cobremex.com/caracas/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 309
+  country: Venezuela
+  road_name: Cobremex-Tachira
+  url_params:
+    url: https://www.cobremex.com/tachira/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[3]/div/div/div/div[1]/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 310
+  country: Venezuela
+  road_name: Cobremex-Sucre
+  url_params:
+    url: https://www.cobremex.com/sucre/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 311
+  country: Venezuela
+  road_name: Cobremex-Lara
+  url_params:
+    url: https://www.cobremex.com/lara/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[2]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 312
+  country: Venezuela
+  road_name: Cobremex-Falcon
+  url_params:
+    url: https://www.cobremex.com/falcon/
+    request_type: GET
+    kwargs:
+      verify: false
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section[2]/div/div/div/section/div/div[3]/div/div/div/div/figure/a/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 313
+  country: Brazil
+  road_name: epr-vias-do-cafe
+  url_params:
+    url: https://eprviasdocafe.com.br/tarifa-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div[1]/div/div/div/div[3]/div/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 314
+  country: Brazil
+  road_name: epr-lpioneiro-Carambei
+  url_params:
+    url: https://eprlpioneiro.com.br/tarifa-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'Carambei')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 315
+  country: Brazil
+  road_name: epr-lpioneiro-Jacarezinho
+  url_params:
+    url: https://eprlpioneiro.com.br/tarifa-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'Jacarezinho')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 316
+  country: Brazil
+  road_name: epr-lpioneiro-Jaguariaiva
+  url_params:
+    url: https://eprlpioneiro.com.br/tarifa-de-pedagio/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'Jaguariaiva')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 317
+  country: Brazil
+  road_name: epr-lpioneiro-SJP
+  url_params:
+    url: https://eprlpioneiro.com.br/tarifa-de-pedagio/
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'SJP')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 318
+  country: Colombia
+  road_name: Peaje-Trapiche-Cisneros-Pandequeso-Cabildo
+  url_params:
+    url: http://www.vinus.com.co/index.php/ubicaciones/peajes
+    request_type: GET
+    kwargs:
+      proxy: true
+      selenium: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Tarifas-2024_Agosto.jpg")]
+      attrs: src
+      slug: http://www.vinus.com.co/index.php/ubicaciones/peajes
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+ 

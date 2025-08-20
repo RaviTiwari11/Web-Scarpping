@@ -1,0 +1,10 @@
+﻿{
+  "id": 48,
+  "region": "asia",
+  "country": "indonesia",
+  "script": "bpjt",
+  "s3_root": "location-checker-data/asia",
+  "gsheet_title": "toll-checker-logs-asia",
+  "gsheet_name": "location-logs",
+  "gchat_link": "https://chat.googleapis.com/v1/spaces/AAAAGK070ck/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=8NP-gW3Gei97ZxiPJFojIk6qxXMTfhk95OjDN2T3rcY"
+}

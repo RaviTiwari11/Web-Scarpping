@@ -1,0 +1,33 @@
+﻿{
+  "config_dict": {
+    "config_path": "region_configs/config_us_canada.yml",
+    "cron_string": "30 09 * * *",
+    "s3_root": "toll-checker-data/north_america",
+    "gsheet_title": "toll-checker-logs-north-america",
+    "gsheet_name": "rate-logs",
+    "gchat_link": "https://chat.googleapis.com/v1/spaces/AAAA4IdjFPs/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=KmpUbPErnXJt54N47fes_HXOestV2FmTXX_xy2o9Ebo"
+  },
+  "val_dict": {
+    "id": 7,
+    "country": "US Canada",
+    "state": "California",
+    "road_name": "17-Mile drive (Pacific Grove)",
+    "url_params": {
+      "url": "https://www.pebblebeach.com/17-mile-drive/",
+      "request_type": "GET"
+    },
+    "extractor_params": {
+      "type": "soup",
+      "kwargs": {
+        "xpath": "//p[contains(text(), \"$\")]"
+      }
+    },
+    "transformer_params": {
+      "type": "soup"
+    },
+    "loader_params": {
+      "type": "json",
+      "ext": "json"
+    }
+  }
+}

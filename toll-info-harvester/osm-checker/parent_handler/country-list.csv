@@ -1,0 +1,92 @@
+﻿id,region,country,area_id
+1,africa,Kenya,192798
+2,africa,Morocco,3630439
+3,africa,Nigeria,192787
+4,africa,South Africa,87565
+5,africa,Uganda,192796
+6,asia,Bangladesh,184640
+7,asia,Brunei,2103120
+8,asia,Indonesia,304751
+9,asia,Israel,1473946
+10,asia,Japan,382313
+11,asia,Laos,49903
+12,asia,Malaysia,2108121
+13,asia,Philippines,443174
+14,asia,Saudi Arabia,307584
+15,asia,Singapore,536780
+16,asia,Taiwan,449220
+17,asia,Thailand,2067731
+18,asia,United Arab Emirates,307763
+19,asia,Vietnam,49915
+20,australia,Australia,80500
+21,australia,New Zealand,556706
+22,europe,Albania,53292
+23,europe,Andorra,9407
+24,europe,Austria,16239
+25,europe,Belarus,59065
+26,europe,Belgium,52411
+27,europe,Bosnia and Herzegovina,2528142
+28,europe,Bulgaria,186382
+29,europe,Croatia,214885
+30,europe,Czechia,51684
+31,europe,Denmark,50046
+32,europe,Estonia,79510
+33,europe,Finland,54224
+34,europe,France,2202162
+35,europe,Germany,51477
+36,europe,Greece,192307
+37,europe,Hungary,21335
+38,europe,Iceland,299133
+39,europe,Ireland,62273
+40,europe,Italy,365331
+41,europe,Kosovo,2088990
+42,europe,Latvia,72594
+43,europe,Liechtenstein,1155955
+44,europe,Lithuania,72596
+45,europe,Luxembourg,2171347
+46,europe,Malta,365307
+47,europe,Moldova,58974
+48,europe,Monaco,1124039
+49,europe,Montenegro,53296
+50,europe,Netherlands,47796
+51,europe,North Macedonia,53293
+52,europe,Norway,2978650
+53,europe,Poland,49715
+54,europe,Portugal,295480
+55,europe,Romania,90689
+56,europe,Russia,60189
+57,europe,San Marino,54624
+58,europe,Serbia,1741311
+59,europe,Slovakia,14296
+60,europe,Slovenia,218657
+61,europe,Spain,1311341
+62,europe,Sweden,52822
+63,europe,Switzerland,51701
+64,europe,Turkey,174737
+65,europe,Ukraine,60199
+66,europe,United Kingdom,62149
+67,india,India,304716
+68,latin_america,Argentina,286393
+69,latin_america,Bolivia,252645
+70,latin_america,Brazil,59470
+71,latin_america,Chile,167454
+72,latin_america,Colombia,120027
+73,latin_america,Ecuador,108089
+74,latin_america,Guyana,287083
+75,latin_america,Paraguay,287077
+76,latin_america,Peru,288247
+77,latin_america,Uruguay,287072
+78,latin_america,Venezuela,272644
+79,north_america,Bahamas,547469
+80,north_america,Belize,287827
+81,north_america,Canada,1428125
+82,north_america,Costa Rica,287667
+83,north_america,Cuba,307833
+84,north_america,Dominican Republic,307828
+85,north_america,Guatemala,1521463
+86,north_america,Honduras,287670
+87,north_america,Jamaica,555017
+88,north_america,Mexico,114686
+89,north_america,Panama,287668
+90,north_america,Puerto Rico,4422604
+91,north_america,United States of America,148838

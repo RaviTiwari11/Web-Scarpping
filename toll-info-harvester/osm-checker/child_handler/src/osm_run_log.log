@@ -1,0 +1,5 @@
+2024-04-03 12:04:53,812 - [INFO] - (osm_extractor.py).__init__ - Working on the country: Montenegro
+2024-04-03 12:04:56,586 - [INFO] - (osm_extractor.py).upload_data_to_s3 - csv_data_2024_04_03.csv file is created
+2024-04-03 12:04:56,586 - [INFO] - (osm_extractor.py).extract_osm_data - completed extraction of osm data. csv_data_2024_04_03.csv is created
+2024-04-03 12:04:57,926 - [INFO] - (osm_extractor.py).upload_data_to_s3 - kml_data_2024_04_03.kml file is created
+2024-04-03 12:04:58,252 - [INFO] - (osm_extractor.py).run - Ran for this first time in this download

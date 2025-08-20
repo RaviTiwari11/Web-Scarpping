@@ -1,0 +1,155 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  sam-app
+
+  Sample SAM Template for sam-app
+
+# More info about Globals: https://github.com/awslabs/serverless-application-model/blob/master/docs/globals.rst
+# Globals:
+#   Function:
+#     MemorySize: 512
+
+Resources:
+  RateDependencyLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      LayerName: toll-rate-checher-dependencies
+      CompatibleArchitectures:
+        - x86_64
+      CompatibleRuntimes:
+        - python3.10
+      ContentUri: dependencies_layer/
+
+  RateParentFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      CodeUri: parent_handler/
+      Timeout: 900
+      FunctionName: toll-rate-checker-main
+      PackageType: Zip
+      Handler: app.parent_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref RateDependencyLayer
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - lambda:InvokeFunction
+              Resource:
+                - !GetAtt RateChildFunction.Arn
+      Events:
+        ScheduleEventUsCanada:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 09 * * ? *)
+        ScheduleEventNorthAmerica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 11 * * ? *)
+        ScheduleEventEurope:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 02 * * ? *)
+        ScheduleEventAsia:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 22 * * ? *)
+        ScheduleEventLatinAmerica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 07 * * ? *)
+        ScheduleEventAfrica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 00 * * ? *)
+
+  RateChildFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      FunctionName: toll-rate-checker-child
+      CodeUri: ./child_handler/
+      Timeout: 500
+      PackageType: Image
+      ImageConfig:
+        Command: ["child_handler/app.child_handler"]
+      MemorySize: 1024
+      Architectures:
+        # - arm64
+        - x86_64
+      Environment:
+        Variables:
+          GSHEET_CREDS: "{{resolve:ssm:/dzone/GSHEET_CREDS}}"
+      ReservedConcurrentExecutions: 1
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:GetObject
+                - s3:PutObject
+                - s3:DeleteObject
+              Resource:
+                - arn:aws:s3:::temp-dzone-data/*
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:ListBucket
+              Resource:
+                - arn:aws:s3:::temp-dzone-data
+    Metadata:
+      Dockerfile: ./Dockerfile
+      DockerContext: .
+      DockerBuildArgs:
+        PREFECT_HOME: /tmp/.prefect
+        PREFECT_API_KEY: "{{resolve:ssm:/dzone/PREFECT_API_KEY}}"
+        PREFECT__BACKEND: server
+        PREFECT_API_URL: "{{resolve:ssm:/dzone/PREFECT_API_URL}}"
+        GSHEET_CREDS: !Ref GSHEET_CREDS
+
+  RateLogFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      CodeUri: log_handler/
+      Timeout: 500
+      MemorySize: 2048
+      FunctionName: toll-rate-checker-log
+      PackageType: Zip
+      Handler: app.log_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref RateDependencyLayer
+      Environment:
+        Variables:
+          GSHEET_CREDS: "{{resolve:ssm:/dzone/GSHEET_CREDS}}"
+      Events:
+        ScheduleEventUsCanada:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 11 * * ? *)
+        ScheduleEventNorthAmerica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 13 * * ? *)
+        ScheduleEventEurope:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 04 * * ? *)
+        ScheduleEventAsia:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 00 * * ? *)
+        ScheduleEventLatinAmerica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 09 * * ? *)
+        ScheduleEventAfrica:
+          Type: Schedule
+          Properties:
+            Schedule: cron(00 02 * * ? *)

@@ -1,0 +1,11 @@
+numpy==1.25.1
+pandas==2.0.3
+requests==2.31.0
+beautifulsoup4==4.12.2
+bs4==0.0.1
+httpcore==0.17.3
+httplib2==0.22.0
+httpx==0.24.1
+boto3
+google-auth
+google-api-python-client

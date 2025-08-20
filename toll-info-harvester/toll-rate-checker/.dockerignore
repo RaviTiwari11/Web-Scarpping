@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__
+.aws-sam
+template.yaml
+samconfig.toml
+geckodriver.log
+.vscode
+*.pytest*
+tests
+dependencies_layer

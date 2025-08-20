@@ -1,0 +1,17 @@
+**/*.DS_Store
+**/*.csv
+raw_csvs*
+raw_files
+**/*.db
+*.pyc
+.vscode
+**/*__pycache__
+.tmp
+for-presentation
+app.log
+ipynb
+**/*.parquet
+**/*.sql
+failed_csvs
+.git
+.gitignore

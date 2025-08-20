@@ -1,0 +1,866 @@
+- id: 200
+  country: Mexico
+  road_name: libramiento Toluca
+  url_params:
+    url: https://www.libramientotoluca.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 201
+  country: Mexico
+  road_name: Autopista Urbana Norte
+  url_params:
+    url: https://www.aunorte.com.mx/rutas-y-tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 202
+  country: Mexico
+  road_name: Viaducto Bicentenario
+  url_params:
+    url: https://www.viaductobicentenario.com.mx/rutas-y-tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 203
+  country: Mexico
+  road_name: Autopista Benito Juarez
+  url_params:
+    url: http://orler.org/index.php/tarifa1
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 204
+  country: Mexico
+  road_name: Tepic Mazatlan
+  url_params:
+    url: https://www.tepicmazatlan.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 205
+  country: Mexico
+  road_name: Autopista Lerma Tenango
+  url_params:
+    url: http://autopista-lerma-tenango.com.mx/tarifas.html
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 206
+  country: Mexico
+  road_name: Chihuahua
+  url_params:
+    url: https://carreteras.chihuahua.gob.mx/tarifas
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 207
+  country: Mexico
+  road_name: La Hortaliza
+  url_params:
+    url: https://www.mejoresrutas.com/caseta/mx-la-hortaliza
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 208
+  country: Mexico
+  road_name: Autopista Guadalajara Tepic
+  url_params:
+    url: http://www.autopistaguadalajaratepic.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 209
+  country: Mexico
+  road_name: Mazatlan Culiacan
+  url_params:
+    url: https://www.mazatlanculiacan.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 210
+  country: Mexico
+  road_name: Autopista Tuxpantampico
+  url_params:
+    url: https://autopistatuxpantampico.com/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="page_wrapper"]/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 211
+  country: Mexico
+  road_name: Autopista Las Varas Vallarta
+  url_params:
+    url: https://www.lasvaras-ptovallarta.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 212
+  country: Mexico
+  road_name: Libramiento Irapuato
+  url_params:
+    url: http://libramientoirapuato.mx/tarifas.html
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 213
+  country: Mexico
+  road_name: Autopista Urbana Sur
+  url_params:
+    url: https://www.ausur.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 214
+  country: Mexico
+  road_name: Circuito Exterior
+  url_params:
+    url: https://www.circuitoexterior.mx/rutas-y-tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 215
+  country: Mexico
+  road_name: Supervia
+  url_params:
+    url: https://www.supervia.mx/tarifas.php
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="page"]/div[1]/section/div/div[2]/img
+      slug: https://www.supervia.mx/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 216
+  country: Mexico
+  road_name: Common SCT
+  url_params:
+    url: https://app.sct.gob.mx/sibuac_internet/ControllerUI?action=CmdTarifaRep1&countVias=159&radioTipoIva=2&radioSel=1&selectVia=193&selectVia=196&selectVia=1&selectVia=209&selectVia=4&selectVia=227&selectVia=5&selectVia=19&selectVia=7&selectVia=9&selectVia=10&selectVia=240&selectVia=12&selectVia=13&selectVia=14&selectVia=16&selectVia=115&selectVia=18&selectVia=218&selectVia=20&selectVia=243&selectVia=21&selectVia=22&selectVia=23&selectVia=118&selectVia=8&selectVia=195&selectVia=25&selectVia=26&selectVia=27&selectVia=28&selectVia=29&selectVia=30&selectVia=6&selectVia=251&selectVia=32&selectVia=33&selectVia=224&selectVia=35&selectVia=36&selectVia=237&selectVia=244&selectVia=231&selectVia=233&selectVia=37&selectVia=212&selectVia=225&selectVia=176&selectVia=177&selectVia=199&selectVia=247&selectVia=39&selectVia=205&selectVia=250&selectVia=256&selectVia=48&selectVia=245&selectVia=40&selectVia=217&selectVia=241&selectVia=238&selectVia=249&selectVia=42&selectVia=43&selectVia=259&selectVia=45&selectVia=246&selectVia=230&selectVia=49&selectVia=51&selectVia=52&selectVia=54&selectVia=55&selectVia=56&selectVia=57&selectVia=58&selectVia=252&selectVia=59&selectVia=219&selectVia=203&selectVia=60&selectVia=260&selectVia=61&selectVia=62&selectVia=215&selectVia=192&selectVia=65&selectVia=213&selectVia=66&selectVia=67&selectVia=68&selectVia=64&selectVia=69&selectVia=70&selectVia=72&selectVia=73&selectVia=74&selectVia=75&selectVia=76&selectVia=77&selectVia=254&selectVia=232&selectVia=214&selectVia=78&selectVia=79&selectVia=198&selectVia=80&selectVia=81&selectVia=162&selectVia=83&selectVia=84&selectVia=85&selectVia=87&selectVia=86&selectVia=88&selectVia=90&selectVia=91&selectVia=89&selectVia=92&selectVia=93&selectVia=229&selectVia=94&selectVia=95&selectVia=211&selectVia=96&selectVia=97&selectVia=210&selectVia=98&selectVia=99&selectVia=100&selectVia=101&selectVia=102&selectVia=103&selectVia=104&selectVia=106&selectVia=107&selectVia=31&selectVia=109&selectVia=110&selectVia=50&selectVia=228&selectVia=114&selectVia=242&selectVia=180&selectVia=111&selectVia=112&selectVia=200&selectVia=119&selectVia=207&selectVia=253&selectVia=204&selectVia=117&selectVia=120&selectVia=121&selectVia=122&selectVia=258&selectVia=123&selectVia=124&selectVia=125
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 217
+  country: Mexico
+  road_name: Common Saascaem Edomex
+  url_params:
+    url: https://saascaem.edomex.gob.mx/tarifas-red-estatal-autopistas
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 218
+  country: Mexico
+  road_name: Common Viapass
+  url_params:
+    url: https://www.viapass.com.mx/Portal_web/tarifas
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 220
+  country: Mexico
+  road_name: Autopista Atlacomulco Maravatio
+  url_params:
+    url: https://website.autopistaatlacomulcomaravatio.com/index.php/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 221
+  country: Mexico
+  road_name: Saltillo Monterrey
+  url_params:
+    url: https://operadoravial.com/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 222
+  country: Mexico
+  road_name: Autopista Morelia Salamanca
+  url_params:
+    url: https://camssa.com.mx/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 223
+  country: Mexico
+  road_name: Libramiento Chihuahua
+  url_params:
+    url: https://mrolibramientochihuahua.com/operacion/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 224
+  country: Mexico
+  road_name: Calderon
+  url_params:
+    url: https://www.mejoresrutas.com/caseta/mx-calderon
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 225
+  country: Mexico
+  road_name: Autopista Perote-Banderilla
+  url_params:
+    url: https://copexa.com/tarifas
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 226
+  country: Mexico
+  road_name: Amozoc Perote
+  url_params:
+    url: https://www.ganamexico.com.mx/rutas-y-tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 227
+  country: Mexico
+  road_name: Periderico y Cuauhtemoc
+  url_params:
+    url: https://www.clepsa.com/rutas_tarifas.html
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 228
+  country: Mexico
+  road_name: Tramo Nautla - Gutierrez Zamora
+  url_params:
+    url: https://autopistacardelpozarica.com/tarifas/
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="eluidf9f982cc"]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 229
+  country: Mexico
+  road_name: Libramiento Carrillo
+  url_params:
+    url: https://www.libramientocarrillo.com/maps-fees.php
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 230
+  country: Mexico
+  road_name: Common Redviacorta
+  url_params:
+    url: https://www.redviacorta.mx/es/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/section/div/div[2]/div/div/div[3]/img
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 231
+  country: Mexico
+  road_name: Autopista Salamanca Leon 1
+  url_params:
+    url: https://www.gmautopista.com/Paginas/Tarifas.aspx
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="MSOImageWebPart_WebPartWPQ5"]
+      slug: https://www.gmautopista.com/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 232
+  country: Mexico
+  road_name: Autopista Salamanca Leon 2
+  url_params:
+    url: https://www.gmautopista.com/Paginas/Tarifas.aspx
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="MSOImageWebPart_WebPartWPQ3"]
+      slug: https://www.gmautopista.com/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 233
+  country: Mexico
+  road_name: Libramiento Celaya
+  url_params:
+    url: http://www.libramientocelaya.com.mx/index.php/tarifas
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="component"]/div[2]/div[2]/center/img
+      slug: http://www.libramientocelaya.com.mx/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 234
+  country: Mexico
+  road_name: Libramiento Providencia Fresnillo
+  url_params:
+    url: https://grupoprofrezac.com.mx/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'tarifes')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 236
+  country: Mexico
+  road_name: Guadalajara - Colima
+  url_params:
+    url: https://autopistaguadalajaracolima.com/mapas-y-tarifas/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content"]/div[4]/figure/img
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 300
+  country: Bahamas
+  road_name: Sir Sidney Poitier Bridge
+  url_params:
+    url: https://bahamasbridgeauthority.com/faqs/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 301
+  country: Costa Rica
+  road_name: Conavi
+  url_params:
+    url: https://conavi.go.cr/peajes
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 302
+  country: Costa Rica
+  road_name: Globalvia-Ruta 27
+  url_params:
+    url: https://globalviaruta27.com/tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 303
+  country: Dominican-Republic
+  road_name: Autopista 6 de Noviembre
+  url_params:
+    url: https://rdvial.gob.do/peajes/6-de-noviembre/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 304
+  country: Dominican-Republic
+  road_name: Av. Circunvalacion Nte
+  url_params:
+    url: https://rdvial.gob.do/peajes/circunvalacion-santiago/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 305
+  country: Dominican-Republic
+  road_name: Circunvalacion Juan Bosch
+  url_params:
+    url: https://rdvial.gob.do/peajes/circunvalacion-juan-bosch-1/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 306
+  country: Dominican-Republic
+  road_name: Circunvalacion Juan Bosch 2
+  url_params:
+    url: https://rdvial.gob.do/peajes/circunvalacion-juan-bosch-2/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 307
+  country: Dominican-Republic
+  road_name: Circunvalacion Juan Bosch Tramo 2B
+  url_params:
+    url: https://rdvial.gob.do/peajes/circunvalacion-juan-bosch-tramo-2b/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 308
+  country: Dominican-Republic
+  road_name: DER-1-Duarte
+  url_params:
+    url: https://rdvial.gob.do/peajes/duarte/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 309
+  country: Dominican-Republic
+  road_name: DER-2-Sanchez
+  url_params:
+    url: https://rdvial.gob.do/peajes/sanchez/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 310
+  country: Dominican-Republic
+  road_name: DER-3-Coral
+  url_params:
+    url: https://rdvial.gob.do/peajes/coral-1/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 311
+  country: Dominican-Republic
+  road_name: DER-3-Coral 2
+  url_params:
+    url: https://rdvial.gob.do/peajes/coral-2/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 312
+  country: Dominican-Republic
+  road_name: DER-3-La-Romana
+  url_params:
+    url: https://rdvial.gob.do/peajes/la-romana/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 313
+  country: Dominican-Republic
+  road_name: DER-3-Las-Americas
+  url_params:
+    url: https://rdvial.gob.do/peajes/las-americas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 314
+  country: Dominican-Republic
+  road_name: Autopista de Samana
+  url_params:
+    url: https://www.conectate.com.do/articulo/precio-peajes-autopista-samana/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 315
+  country: Guatemala
+  road_name: VAS
+  url_params:
+    url: https://vasguatemala.com/tarifa_y-plan-de-beneficios/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="post-2415"]/div/div/div/div[2]/div[5]/div/div[2]/span/img
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 316
+  country: Honduras
+  road_name: Ca 5
+  url_params:
+    url: https://covih.com/tarifas
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="tarifas"]/div/img
+      slug: https://covih.com/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 317
+  country: Jamaica
+  road_name: Jio
+  url_params:
+    url: https://www.transjamhighways.com/toll_rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json

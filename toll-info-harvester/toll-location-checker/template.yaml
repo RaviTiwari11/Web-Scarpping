@@ -1,0 +1,107 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  sam-app
+
+  Sample SAM Template for sam-app
+
+# More info about Globals: https://github.com/awslabs/serverless-application-model/blob/master/docs/globals.rst
+# Globals:
+#   Function:
+#     MemorySize: 512
+
+Resources:
+  LocationDependencyLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      LayerName: toll-location-checher-dependencies
+      CompatibleArchitectures:
+        - x86_64
+      CompatibleRuntimes:
+        - python3.10
+      ContentUri: dependencies_layer/
+
+  LocationParentFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      CodeUri: parent_handler/
+      Timeout: 500
+      FunctionName: toll-location-checker-main
+      PackageType: Zip
+      Handler: app.parent_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref LocationDependencyLayer
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - lambda:InvokeFunction
+              Resource:
+                - !GetAtt LocationChildFunction.Arn
+      Events:
+        ScheduleEvent:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 00 * * ? *)
+
+  LocationChildFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      FunctionName: toll-location-checker-child
+      CodeUri: ./child_handler/
+      Timeout: 500
+      PackageType: Zip
+      MemorySize: 512
+      Handler: app.child_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref LocationDependencyLayer
+      ReservedConcurrentExecutions: 1
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:GetObject
+                - s3:PutObject
+              Resource:
+                - arn:aws:s3:::dzone-data/*
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:ListBucket
+              Resource:
+                - arn:aws:s3:::dzone-data
+      Environment:
+        Variables:
+          GSHEET_CREDS: "{{resolve:ssm:/dzone/GSHEET_CREDS}}"
+
+  LocationLogFunction:
+    Type: AWS::Serverless::Function # More info about Function Resource: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#awsserverlessfunction
+    Properties:
+      FunctionName: toll-location-checker-log
+      CodeUri: ./log_handler/
+      Timeout: 500
+      MemorySize: 2048
+      PackageType: Zip
+      Handler: app.log_handler
+      Runtime: python3.10
+      Architectures:
+        # - arm64
+        - x86_64
+      Layers:
+        - !Ref LocationDependencyLayer
+      Environment:
+        Variables:
+          GSHEET_CREDS: "{{resolve:ssm:/dzone/GSHEET_CREDS}}"
+      Events:
+        ScheduleEvent:
+          Type: Schedule
+          Properties:
+            Schedule: cron(30 01 * * ? *)

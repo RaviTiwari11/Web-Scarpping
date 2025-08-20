@@ -1,0 +1,2936 @@
+- id: 1
+  country: Spain
+  road_name: A-636-gipuzkoa
+  url_params:
+    url: https://www.bidegi.eus/eu/tarifak
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="changeIcons"]/div[2]/div[4]/div/div/a
+      slug: https://www.bidegi.eus/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 2
+  country: Spain
+  road_name: AP-7-Weblinks-Malaga-Estepona
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[10]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 3
+  country: Spain
+  road_name: AP-7-Weblinks-Estepona-Guadiaro
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[9]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 4
+  country: Spain
+  road_name: AP-7-AP-2-Alicante_Valencia
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/ap-7-circ-alicante
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__615"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 5
+  country: Spain
+  road_name: AP-7-Weblinks-_Alicante_Cartagena
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[8]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 6
+  country: Spain
+  road_name: AG-57-puxeiros-val-minor
+  url_params:
+    url: https://www.autoestradas.com/la-autopista/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="main"]/div[2]/div/main/div/div/div[3]/div[4]/div[2]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 7
+  country: Spain
+  road_name: AG-55-autoestradas
+  url_params:
+    url: https://www.autoestradas.com/la-autopista/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="main"]/div[2]/div/main/div/div/div[2]/div[4]/div[2]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 8
+  country: Spain
+  road_name: AP-71-autopista
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[5]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 9
+  country: Spain
+  road_name: AP-68-avasa
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[4]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 10
+  country: Spain
+  road_name: AP-66-autopista
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[1]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 11
+  country: Spain
+  road_name: AP-6-AP-51-AP-61
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[2]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 12
+  country: Spain
+  road_name: AP-53-autopista
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[4]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 13
+  country: Spain
+  road_name: AP-46-autopista
+  url_params:
+    url: https://www.autopistadelguadalmedina.com/peaje/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 14
+  country: Spain
+  road_name: AP-41-seitt
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/ap-41
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__726"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 15
+  country: Spain
+  road_name: M-12-seitt
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/m-12
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__671"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 16
+  country: Portugal
+  road_name: bridge-Weblinks
+  url_params:
+    url: https://www.imt-ip.pt/sites/IMTT/Portugues/InfraestruturasRodoviarias/RedeRodoviaria/Paginas/TaxasdePortagemLusoponte_Ponte25deAbrilePonteVascodaGama.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 17
+  country: Portugal
+  road_name: A28-Weblinks
+  url_params:
+    url: https://www.vialivre.pt/en/tolls/tolls-on-a28/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 18
+  country: Portugal
+  road_name: A22-WebLinks
+  url_params:
+    url: https://www.vialivre.pt/en/tolls/tolls-on-a22/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 19
+  country: Portugal
+  road_name: A25-Weblinks
+  url_params:
+    url: https://www.ascendi.pt/en/electronic-tolls/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 20
+  country: Portugal
+  road_name: A24-Weblinks
+  url_params:
+    url: https://www.ascendi.pt/en/electronic-tolls/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 21
+  country: Portugal
+  road_name: A13-Weblinks
+  url_params:
+    url: https://www.ascendi.pt/en/electronic-tolls/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 4
+  loader_params:
+    type: json
+    ext: json
+- id: 22
+  country: Portugal
+  road_name: A16-Weblinks
+  url_params:
+    url: https://www.ascendi.pt/en/traditional-tolls/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 23
+  country: Portugal
+  road_name: A17-A29-Weblinks
+  url_params:
+    url: https://www.ascendi.pt/en/electronic-tolls/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 24
+  country: France
+  road_name: aliae-weblinks-A79
+  url_params:
+    url: https://www.aliae.com/ways-to-pay
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="app"]/div[1]/main/section[6]/div/div/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 25
+  country: France
+  road_name: 06_area
+  url_params:
+    url: https://voyage.aprr.fr/tarifs-de-peage
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="block-aprr-content"]/div/article/div[2]/div[4]/div[2]/div[1]/div/p[4]/a[2]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 26
+  country: France
+  road_name: 02_system_weblinks
+  url_params:
+    url: https://www.peripheriquenord.com/produits/tarif-au-passage/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 27
+  country: Turkey
+  road_name: O-6
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[16]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 28
+  country: Turkey
+  road_name: O-21
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[15]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 29
+  country: Turkey
+  road_name: O-33
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[14]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 30
+  country: Turkey
+  road_name: O-7-Kuzey Marmara Avrupa Motorway
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[12]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 31
+  country: Turkey
+  road_name: O-7-Kuzey Marmara Anadolu Motorway
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[13]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 32
+  country: Turkey
+  road_name: O-7-Yavuz Sultan Selim Brdge and Northern Ring Motorway
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[11]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 33
+  country: Romania
+  road_name: Giurgeni - Vadul Oii Bridge
+  url_params:
+    url: https://www.taxapod.com/taxa-pod-giurgeni-vadu-oii-dn2a-e60/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 34
+  country: Romania
+  road_name: Calafat - Vidin Bridge
+  url_params:
+    url: https://www.taxapod.com/taxa-trecere-pod-calafat-vidin-dn56-e79/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 35
+  country: Romania
+  road_name: Giurgiu - Rousse Bridge
+  url_params:
+    url: https://www.taxapod.com/taxa-pod-giurgiu-ruse-podul-prieteniei-dn5-e85-e70/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 36
+  country: Greece
+  road_name: aegean_Weblinks
+  url_params:
+    url: https://www.aegeanmotorway.gr/en/travel-info/tolls/toll-prices/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 37
+  country: Greece
+  road_name: aodos-Weblinks
+  url_params:
+    url: https://www.aodos.gr/diodia-e-pass/diodia_eisodou/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 38
+  country: Greece
+  road_name: Egnatia-Weblinks-EGNATIA MOTORWAY
+  url_params:
+    url: https://egnatia.eu/en/for-the-citizen/stathmoi-diodion-timokatalogoi/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 39
+  country: Greece
+  road_name: Kentriki_Weblinks
+  url_params:
+    url: https://www.kentrikiodos.gr/highways/toll-fees/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 40
+  country: Greece
+  road_name: moreas_Weblinks
+  url_params:
+    url: https://www.moreas.com.gr/leitourgia/diodia
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 41
+  country: Greece
+  road_name: neaodos_Weblinks
+  url_params:
+    url: https://www.neaodos.gr/highways/tolls/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 42
+  country: Greece
+  road_name: Rio-Antirrio-Bridge
+  url_params:
+    url: https://www.gefyra.gr/prices/Times-Diodion/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 43
+  country: Netherlands
+  road_name: Blankenburg connection
+  url_params:
+    url: https://www.e-tol.nl/tolbedragen
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/section[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 44
+  country: Netherlands
+  road_name: Kiltunnel
+  url_params:
+    url: https://www.kiltunnel.nl/tarieven
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="tarieven"]/div/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 45
+  country: Netherlands
+  road_name: Westerscheldetunnelweg
+  url_params:
+    url: https://www.westerscheldetunnel.nl/en/rates-ways-to-pay/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/section/section/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 46
+  country: Belgium
+  road_name: Liefkenshoektunnel_weblinks
+  url_params:
+    url: https://www.liefkenshoektunnel.be/nl/tarieven-abonnementen#de-teletolbadge
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="block-lht-content"]/article/div/header/div/div[4]/section[2]/div/div/div/div/section/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 47
+  country: Belgium
+  road_name: distance_based_standard
+  url_params:
+    url: https://www.viapass.be/en/downloads/tariffs/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="coconut-a"]/section[2]/div/div[2]/div/div/p[2]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 48
+  country: Austria
+  road_name: Dachstein Mautstrabe
+  url_params:
+    url: https://www.rvb.at/de/dachstein-strasse/gebuehren.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/div[3]/main/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 49
+  country: Austria
+  road_name: Dolomitenstrabe
+  url_params:
+    url: https://www.dolomitenstrasse.at/tarife/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 50
+  country: Austria
+  road_name: Gerlos Alpenstrabe
+  url_params:
+    url: https://www.gerlosstrasse.at/gs/de/preiseundoeffnungszeiten
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main/div[4]/div/section/div/div[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 51
+  country: Greece
+  road_name: Egnatia-Weblinks-AKTIO-PREVEZA TUNNEL
+  url_params:
+    url: https://egnatia.eu/en/for-the-citizen/stathmoi-diodion-timokatalogoi/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 52
+  country: Greece
+  road_name: Egnatia-Weblinks-TOLL STATIONS
+  url_params:
+    url: https://egnatia.eu/en/for-the-citizen/stathmoi-diodion-timokatalogoi/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 54
+  country: Netherlands
+  road_name: Westerschelde
+  url_params:
+    url: https://www.westerscheldetunnel.nl/en/rates-ways-to-pay/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/section/section/div[1]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 55
+  country: Italy
+  road_name: Casello Tunnel Schio Valdagno
+  url_params:
+    url: https://vi-abilita.it/tunnel-schio-valdagno/#pedaggio
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 56
+  country: Italy
+  road_name: Saint Bernard Tunnel
+  url_params:
+    url: https://letunnel.com/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="content"]/div/div[1]/div[5]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 57
+  country: Italy
+  road_name: Tangenziale di Napoli
+  url_params:
+    url: http://www.tangenzialedinapoli.it/it/tariffe
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 58
+  country: UK
+  road_name: M6 Weblinks
+  url_params:
+    url: https://www.m6toll.co.uk/pricing/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 60
+  country: UK
+  road_name: Kingsway Tunnel
+  url_params:
+    url: https://www.merseytravel.gov.uk/tunnels/tolls-fees-and-charges/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[8]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 61
+  country: UK
+  road_name: Tamar Bridge
+  url_params:
+    url: https://www.tamarcrossings.org.uk/prices/tamar-bridge-tolls/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 62
+  country: UK
+  road_name: Tyne Tunnel
+  url_params:
+    url: https://www.tt2.co.uk/toll-information/toll-prices/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 63
+  country: UK
+  road_name: Whitney Toll Bridge
+  url_params:
+    url: https://www.whitneybridge.com/copy-of-using-the-toll-bridge
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="img_comp-lvnvvo0p4"]/img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 64
+  country: UK
+  road_name: Dulwich Tollgate
+  url_params:
+    url: https://www.thedulwichestate.org.uk/property-on-the-estate/tollgate-and-roads
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="page-detail"]/div/div[3]/div/div/div/div/div/div/div/p[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 65
+  country: UK
+  road_name: Itchen Bridge
+  url_params:
+    url: https://www.southampton.gov.uk/travel-transport/apply-pay/itchen-bridge/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 66
+  country: UK
+  road_name: Humber Bridge
+  url_params:
+    url: https://www.humberbridge.co.uk/humberbridge/toll-charges-restrictions/
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 67
+  country: UK
+  road_name: Dunham bridge
+  url_params:
+    url: https://www.dunhambridge.co.uk/Tolls#2022
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: /html/body/div[1]/div[4]/img
+      slug: https://www.dunhambridge.co.uk/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 68
+  country: UK
+  road_name: Clifton Suspension Bridge
+  url_params:
+    url: https://cliftonbridge.org.uk/crossing-the-bridge/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/div[2]/div/div/div[1]/div/div/p[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 69
+  country: UK
+  road_name: Aldwark Bridge
+  url_params:
+    url: https://www.aldwarkbridge.com/#:~:text=Aldwark%20toll%20bridge%20is%20situated,a%2025%20mile%20round%20trip!
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/article/section/p[4]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 70
+  country: UK
+  road_name: Porlock Manor Estate
+  url_params:
+    url: http://porlockmanorestate.org/Pages/TollRoad.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="layer54"]/font/font
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 71
+  country: UK
+  road_name: Swinford Ensyam bridge
+  url_params:
+    url: https://www.nationaltrail.co.uk/en_GB/attraction/swinford-eynsham-toll-bridge/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="body"]/div[3]/section/div/div/div[2]/div[1]/p[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 72
+  country: UK
+  road_name: Dartford Crossing
+  url_params:
+    url: https://www.gov.uk/pay-dartford-crossing-charge/charges
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 74
+  country: UK
+  road_name: Mersey bridge
+  url_params:
+    url: https://www.merseyflow.co.uk/toll-charges
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 75
+  country: Spain
+  road_name: AP-51
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[1]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 76
+  country: Spain
+  road_name: AP-6
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[2]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 77
+  country: Spain
+  road_name: AP-61
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[3]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 78
+  country: Spain
+  road_name: AP-68
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[4]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 79
+  country: Spain
+  road_name: AP-71
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[5]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 80
+  country: Spain
+  road_name: Seitt 36
+  url_params:
+    url: https://www.seitt-ap36.es/tarifas.php
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="contenido"]/div[2]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 81
+  country: Portugal
+  road_name: A8
+  url_params:
+    url: https://www.aeatlantico.pt/pt/clientes/downloads/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="content-wrapper"]/div/div/div[1]/div[2]/div/div/div[2]/div/a
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 82
+  country: Portugal
+  road_name: A4-41-42
+  url_params:
+    url: https://www.ascendi.pt/en/electronic-tolls/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 83
+  country: France
+  road_name: Sanef
+  url_params:
+    url: https://www.autoroutes.sanef.com/en/my-journey/price-of-my-journey
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'Grille-tarifaire-SANEF')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 84
+  country: France
+  road_name: SAPN
+  url_params:
+    url: https://www.autoroutes.sanef.com/en/my-journey/price-of-my-journey
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'Grille-tarifaire-SAPN')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 85
+  country: Serbia
+  road_name: Beograd-Pesevo
+  url_params:
+    url: https://www.putevi-srbije.rs/index.php/en/kategorizacija-vozila-cenovnik-putarine-2
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="sp-component"]/div/div[2]/div[3]/p[7]/img
+      slug: https://www.putevi-srbije.rs/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 86
+  country: Germany
+  road_name: Herren tunnel
+  url_params:
+    url: https://www.herrentunnel.de/index.php/maut-tarife/maut-tarife-2.html
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="content-wide"]/p[4]/a/img
+      slug: https://www.herrentunnel.de/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 87
+  country: Germany
+  road_name: Warnow tunnel
+  url_params:
+    url: https://www.warnowquerung.de/tarife/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 88
+  country: Turkey
+  road_name: Temmuz Sehitler and Fatih Sultan Mehmet Bridges
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Root/TollsBogazKopruleri.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 89
+  country: Turkey
+  road_name: Avrasya Tuneli
+  url_params:
+    url: https://www.avrasyatuneli.com/ucretlendirme/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="form1"]/div[3]/div[2]/div/div/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 90
+  country: Turkey
+  road_name: O-31
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[17]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 91
+  country: Turkey
+  road_name: O-4
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[4]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 92
+  country: Turkey
+  road_name: O-32
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[5]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 93
+  country: Turkey
+  road_name: O-31 - E87
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[6]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 94
+  country: Turkey
+  road_name: O-52
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[7]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 95
+  country: Ireland
+  road_name: M1 Gormanston to Monasterboice
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 96
+  country: Ireland
+  road_name: M3 Clonee Kells
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 97
+  country: Ireland
+  road_name: M3 between Clonee and Dunshaughlin
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 98
+  country: Ireland
+  road_name: M4 Kilcock Enfield Kinnegad
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 99
+  country: Ireland
+  road_name: N6 Galway Ballinasloe
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 4
+  loader_params:
+    type: json
+    ext: json
+- id: 100
+  country: Ireland
+  road_name: M7-M8 Portlaoise Castletown Portlaoise Cullahill
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 5
+  loader_params:
+    type: json
+    ext: json
+- id: 101
+  country: Ireland
+  road_name: N8 Rathcormac Fermoy Bypass
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 6
+  loader_params:
+    type: json
+    ext: json
+- id: 102
+  country: Ireland
+  road_name: Dublin Tunnel
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 7
+  loader_params:
+    type: json
+    ext: json
+- id: 103
+  country: Ireland
+  road_name: Limerick Tunnel
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 8
+  loader_params:
+    type: json
+    ext: json
+- id: 104
+  country: Ireland
+  road_name: N25 Waterford City Bypass
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 9
+  loader_params:
+    type: json
+    ext: json
+- id: 105
+  country: Ireland
+  road_name: M50
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 10
+  loader_params:
+    type: json
+    ext: json
+- id: 106
+  country: Ireland
+  road_name: East Link Toll Bridge
+  url_params:
+    url: https://etoll.ie/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 11
+  loader_params:
+    type: json
+    ext: json
+- id: 107
+  country: Poland
+  road_name: A-1
+  url_params:
+    url: https://a1.com.pl/kalkulator-oplat-i-planowanie-podrozy/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 108
+  country: Poland
+  road_name: A-4
+  url_params:
+    url: https://www.autostrada-a4.com.pl/en/tolls/tolls-and-methods-of-payment
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 109
+  country: North-Macedonia
+  road_name: North-macedonia
+  url_params:
+    url: https://roads.org.mk/en/toll-system/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 110
+  country: Albania
+  road_name: Kailash-mash Tunnel
+  url_params:
+    url: http://atrako.gov.al/?p=1076
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="the-post"]/div/div[2]/table[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 111
+  country: Andorra
+  road_name: Envalira Tunnel
+  url_params:
+    url: https://www.govern.ad/ordenament-territorial/item/16241-aprovades-les-noves-tarifes-del-tunel-d-envalira-per-a-l-any-2024
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 113
+  country: Spain
+  road_name: AP-36-seitt
+  url_params:
+    url: https://www.seitt-ap36.es/tarifas.php
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="contenido"]/div[2]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 114
+  country: Spain
+  road_name: R-3 Madrid - M-40 - Arganda
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/r-3
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__519"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 115
+  country: Spain
+  road_name: R-5 Madrid - M-40 - Navalcarnero
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/r-5
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__700"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 116
+  country: Spain
+  road_name: R-4 Madrid - M-50 - Ocana
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/r-4
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__563"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 117
+  country: Spain
+  road_name: Artxanda Tunnels (TA)
+  url_params:
+    url: https://interbiak.bizkaia.eus/es/-/tuneles-de-artxanda
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="portlet_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WpCPq1KkpLHL"]/div/div[2]/div/div/div/div/section/div/div/div/div/div/div[2]/div[1]/div[3]/div/p/a
+      slug: https://interbiak.bizkaia.eus/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 118
+  country: Spain
+  road_name: BIZKAIA - GIPUZKOA - ARABA
+  url_params:
+    url: https://interbiak.bizkaia.eus/es/-/variante-sur-metropolitana
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="portlet_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WpCPq1KkpLHL"]/div/div[2]/div/div/div/div/section/div/div/div/div/div/div[2]/div[2]/div[2]/div/p/a
+      slug: https://interbiak.bizkaia.eus/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 119
+  country: Spain
+  road_name: AUTOPISTAS C32
+  url_params:
+    url: https://www.autopistas.com/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="prices-content"]/div/div[6]/div/div/div[3]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 120
+  country: Spain
+  road_name: C-16-Sant Cugat - Terrassa
+  url_params:
+    url: https://www.autema.com/es/tarifas-y-descuentos/tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 121
+  country: Spain
+  road_name: C-16-Cadi Tunnel
+  url_params:
+    url: https://tunels.cat/tunel-del-cadi/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="row-unique-3"]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 122
+  country: Spain
+  road_name: C-16-Vallvidrera Tunnel
+  url_params:
+    url: https://tunels.cat/es/tuneles-de-vallvidrera/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="row-unique-3"]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 123
+  country: Spain
+  road_name: AP-8-AP-1-bidesariak-Burgos - Arminon
+  url_params:
+    url: https://interbiak.bizkaia.eus/es/-/autopista-ap-8
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="portlet_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WpCPq1KkpLHL"]/div/div[2]/div/div/div/div/section/div/div/div/div/div/div[2]/div[1]/div/div/p/a
+      slug: https://interbiak.bizkaia.eus/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 124
+  country: Spain
+  road_name: AP-9-audasa
+  url_params:
+    url: https://www.transportes.gob.es/carreteras/peajes-actuales
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="contenido-principal"]/section/div/div/div/ul/li[12]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 125
+  country: Spain
+  road_name: AP-15-audenasa
+  url_params:
+    url: https://www.audenasa.es/la-autopista/tarifas-y-descuentos/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="main"]/div[2]/div/main/div/div/div[3]/div/div[2]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 127
+  country: Spain
+  road_name: R-2-seitt
+  url_params:
+    url: https://www.seitt.es/areas-negocio/autopistas/r-2
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="pg-id-a11y__341"]/div[1]/article/div/div/div/div/div[1]/div/a
+      slug: https://www.seitt.es/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 128
+  country: Portugal
+  road_name: 01-A8-A17
+  url_params:
+    url: https://www.brisaconcessao.pt/en/clients/tolls/toll-rates#
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="dnn_ctr426_HtmlModule_lblContent"]/p[17]/a
+      slug: https://www.brisaconcessao.pt/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 129
+  country: Portugal
+  road_name: A23
+  url_params:
+    url: https://www.portvias.pt/globalvia-portvias/taxa-de-portagens/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 130
+  country: France
+  road_name: Tunnel-Prado (00_tunnels)
+  url_params:
+    url: https://www.tunnelsprado.com/tarifs
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 131
+  country: France
+  road_name: Tunnel-MB (00_tunnels)
+  url_params:
+    url: https://tunnelmb.net/en-US/vehicles-classification-and-tolls
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id="app-root"]/div[3]/div[2]/div[7]/div/div/div/div/div/div/div/img
+      slug: https://tunnelmb.net/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 132
+  country: France
+  road_name: 04-sftrf
+  url_params:
+    url: https://www.sftrf.fr/tarifs-autoroute/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'tarifs_autoroute') and contains(@href, '.pdf')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 133
+  country: France
+  road_name: 15-cofiroute-weblinks
+  url_params:
+    url: https://a88-alicorne.fr/tarifs/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-253"]/div/div/section[2]/div/div/div/div[4]/div/p/a[1]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 134
+  country: Turkey
+  road_name: O-3
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[9]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 135
+  country: Turkey
+  road_name: O-5
+  url_params:
+    url: https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="ctl00_ctl00_PlaceHolderMainBase_PlaceHolderMain_ctl00__ControlWrapper_RichHtmlField"]/table[10]/tbody/tr/td[2]/a
+      slug: https://www.kgm.gov.tr/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 137
+  country: Sweden
+  road_name: Oresundsbron Bridge
+  url_params:
+    url: https://www.oresundsbron.com/sv/priser
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="__next"]/main/div[2]/div/div/div/div/div/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 138
+  country: Sweden
+  road_name: Gothenburg
+  url_params:
+    url: https://transportstyrelsen.se/en/road/road-tolls/Congestion-taxes-in-Stockholm-and-Goteborg/congestion-tax-in-gothenburg/hours-and-amounts-in-gothenburg/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 139
+  country: Sweden
+  road_name: Stockholm
+  url_params:
+    url: https://transportstyrelsen.se/en/road/road-tolls/Congestion-taxes-in-Stockholm-and-Goteborg/congestion-tax-in-stockholm/hours-and-amounts-in-stockholm/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 140
+  country: Sweden
+  road_name: vignette-sweden
+  url_params:
+    url: https://www.eurovignettes.eu/portal/en/tariffs/tariffs?reset=true
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="fsInput"]/div[1]
+      proxy: true
+      verify: false
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 142
+  country: Switzerland
+  road_name: Tunnel_Munt_la_schera
+  url_params:
+    url: https://www.ekwstrom.ch/en/livigno/price-list
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="block-ekw-content"]/article/div[2]/div[2]/div/div/div[1]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 143
+  country: Slovenia
+  road_name: karavanke-tunnel
+  url_params:
+    url: https://www.dars.si/Karavanke_tunnel
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/article/div[7]/div/div/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 144
+  country: Slovenia
+  road_name: slovenia-vignette
+  url_params:
+    url: https://www.dars.si/Vignette_system/E-vignette
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/article/div[10]/div/div/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 145
+  country: Russia
+  road_name: M-1
+  url_params:
+    url: https://m-road.ru/tariffs/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 146
+  country: Russia
+  road_name: Kama & Bui Bridge
+  url_params:
+    url: https://www.osa-kama.ru/tarify/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main/section/div/div[2]/div[2]/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 147
+  country: Russia
+  road_name: M-3
+  url_params:
+    url: https://avtodor-tr.ru/road/tariffs/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="bx_3218110189_445"]/div[2]/div[1]/a[2]
+      slug: https://avtodor-tr.ru/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 148
+  country: Norway
+  road_name: fjellinjen-without-AUTOPASS
+  url_params:
+    url: https://www.fjellinjen.no/bompenger
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/section[4]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 149
+  country: Norway
+  road_name: fjellinjen-with-AUTOPASS
+  url_params:
+    url: https://www.fjellinjen.no/bompenger
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/section[5]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 150
+  country: Norway
+  road_name: bypakke
+  url_params:
+    url: https://bpsnord.no/bypakke-tenk-tromso/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 151
+  country: Montenegro
+  road_name: A1
+  url_params:
+    url: https://monteput.me/cjenovnik/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/div/div/div/section[2]/div/div/div/div/div/div[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 152
+  country: Montenegro
+  road_name: Sozina-tunnel
+  url_params:
+    url: https://monteput.me/cjenovnik/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="sozinaCijenovnikDesktop"]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 153
+  country: Iceland
+  road_name: Vadlaheidar Tunnel
+  url_params:
+    url: https://mitt.veggjald.is/purchaseVehicleTicket
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="q-app"]/div/div/main/div[3]/div/div/div[5]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 154
+  country: Denmark
+  road_name: Storebaelt Bridge
+  url_params:
+    url: https://storebaelt.dk/en/prices-and-discounts/private/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 156
+  country: Bosnia And Herzegovina
+  road_name: A1-M6
+  url_params:
+    url: https://www.jpautoceste.ba/dionica-sarajevo-zapad-bradina/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, '/wp-content/uploads')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 157
+  country: Bosnia And Herzegovina
+  road_name: E661-Prnjavor
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Prnjavor")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 158
+  country: Bosnia And Herzegovina
+  road_name: E661-NovaTopola
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "NovaTopola")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 159
+  country: Bosnia And Herzegovina
+  road_name: E661-Laktasi
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Laktasi")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 160
+  country: Bosnia And Herzegovina
+  road_name: E661-Kostajnica
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Kostajnica")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 161
+  country: Bosnia And Herzegovina
+  road_name: E661-Kladari
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Kladari")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 162
+  country: Bosnia And Herzegovina
+  road_name: E661-Jakupovci
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Jakupovci")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 163
+  country: Bosnia And Herzegovina
+  road_name: E661-Drugovici
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Drugovici")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 164
+  country: Bosnia And Herzegovina
+  road_name: E661-Catrnja
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Catrnja")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 165
+  country: Bosnia And Herzegovina
+  road_name: E661-Aleksandrovac
+  url_params:
+    url: https://autoputevirs.com/en/cjn/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Aleksandrovac")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 166
+  country: Bosnia And Herzegovina
+  road_name: Medugorje-Ljubuski
+  url_params:
+    url: https://www.jpautoceste.ba/dionica-medjugorje-ljubuski/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, '/wp-content/uploads')]
+      slug: https://www.jpautoceste.ba/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 167
+  country: Austria
+  road_name: System-weblinks
+  url_params:
+    url: https://www.asfinag.at/en/toll/section-toll/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info: null
+      rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 231
+  country: Germany
+  road_name: distance-based
+  url_params:
+    url: https://www.toll-collect.de/de/toll_collect/bezahlen/maut_tarife/p1745_mauttarife_07_2024.html
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 1
+        # rate_table2: 2
+        # rate_table3: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 234
+  country: Hungary
+  road_name: distance-based
+  url_params:
+    url: https://toll-charge.hu/hu/e-utdij/dijak-eud/dijtablazat
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 235
+  country: Russia
+  road_name: distance-based
+  url_params:
+    url: https://platon.ru/ru/about/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[4]/div/div[1]/div[1]/div[2]/span[1]/font/font
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 236
+  country: Russia
+  road_name: M-11-neva
+  url_params:
+    url: https://m11-neva.ru/rate/#rate-block-1
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/div[2]/main/section[1]/div[2]/a
+      slug: https://m11-neva.ru/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 237
+  country: Russia
+  road_name: M-4-don
+  url_params:
+    url: https://avtodor-tr.ru/road/tariffs/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="bx_3218110189_445"]/div[2]/div[1]/a[1]
+      slug: https://avtodor-tr.ru/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 238
+  country: Austria
+  road_name: Postalmstraße Abtenau
+  url_params:
+    url: https://postalm.abtenau-info.at/sommer/postalmstrasse/preise-oeffnungszeiten/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 239
+  country: Austria
+  road_name: Mautstation Rettenbachtal
+  url_params:
+    url: https://www.soelden.com/winter/ski-area/soelden-skipass-price-list/glacier-road-toll-fees.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/main/div[4]/div[2]/div/div/div[2]/div/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 240
+  country: Austria
+  road_name: Mautstelle Partenen
+  url_params:
+    url: https://www.silvretta-bielerhoehe.at/de/Preise-Service/Preise#anchorcontent-areas22
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 241
+  country: Austria
+  road_name: Zillertaler Höhenstraße
+  url_params:
+    url: https://www.zillertaler-hoehenstrasse.com/en/prices
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="content_full"]/div/div[2]/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 242
+  country: Austria
+  road_name: Ursprungalm Mautstraße
+  url_params:
+    url: https://www.zillertaler-hoehenstrasse.com/en/prices
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="allgemein"]/div/div/div[2]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 243
+  country: Austria
+  road_name: Timmelsjoch Hochalpenstraße
+  url_params:
+    url: https://www.timmelsjoch.com/en/rates/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="inlineeditor_en_elementdata_3037_text1"]/div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 244
+  country: Austria
+  road_name: Steinplatte Mautstraße
+  url_params:
+    url: https://www.kitzbueheler-alpen.com/de/pital/mautstrasse-steinplatte.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body/div[2]/main/section/div[4]/p
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 245
+  country: Austria
+  road_name: Reiteralm Mautstraße
+  url_params:
+    url: https://www.reiteralm.at/en/tickets-rates/summer-rates/maut
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="mainContent"]/div[4]/section
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 246
+  country: Austria
+  road_name: Malta Hochalmstraße
+  url_params:
+    url: https://maltatal.rocks/malta-hochalmstrasse/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="post-1626"]/div/ul
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 247
+  country: Austria
+  road_name: Hinterstoder Mautstraße
+  url_params:
+    url: https://www.urlaubsregion-pyhrn-priel.at/en/oesterreich-poi/detail/430004437/panoramastrasse-hinterstoder.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="ttgCollapsePreise"]/div/div[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 248
+  country: Austria
+  road_name: Hohentauern Edelrautehütte Mautstraße
+  url_params:
+    url: https://hohentauern.at/maut/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="post-2399"]/div/div[3]/div/div[3]/div/div[3]/p
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 249
+  country: Austria
+  road_name: Kaiserau Mautstraße
+  url_params:
+    url: https://stiftadmont.at/familienparadies-kaiserau/parken-und-maut/maut-im-sommer/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="lightpress__section--block_b8ecd173bf36fea40569b2b93109eb17"]/div/div/div/div/p[4]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 250
+  country: Austria
+  road_name: Kolm Saigurn Mautstraße
+  url_params:
+    url: https://www.rauris.net/Mautstrasse_Kolm-Saigurn
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="aspnetForm"]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 251
+  country: Austria
+  road_name: Spielbergalm Mautstraße
+  url_params:
+    url: https://www.spielbergalm.com/kontakt-anfahrt/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="post-2006"]/div/p[1]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 252
+  country: Austria
+  road_name: Hinterriss Eng Mautstraße
+  url_params:
+    url: http://www.mautstrasse-hinterriss-eng.at/index.php/mautgebuehren
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 253
+  country: Austria
+  road_name: Gaishorn am See Panoramastraße
+  url_params:
+    url: https://www.alpenverein.at/moedlingerhuette/informationen.php
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 254
+  country: Austria
+  road_name: Felbertauernstraße
+  url_params:
+    url: https://www.felbertauernstrasse.at/ticketstarife/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="start"]/div[3]/div[2]/div[2]/p[2]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 255
+  country: Austria
+  road_name: Achensee Gramai Mautstraße
+  url_params:
+    url: https://www.karwendel-urlaub.de/reisefuehrer/achensee/pertisau/mautstrasse-gernalm/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="post-829"]/div/p[15]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 256
+  country: Germany
+  road_name: Balm Bund
+  url_params:
+    url: https://www.balm.bund.de/EN/Topics/HGVTolls/Tolltable/tolltable.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //a[contains(@href, '.zip')]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json

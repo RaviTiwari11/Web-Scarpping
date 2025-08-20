@@ -1,0 +1,185 @@
+- id: 1
+  country: Kenya
+  road_name: Nairobi Expressway
+  url_params:
+    url: https://nairobiexpressway.ke/nairobi-expressway-toll-rates
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="app"]/section/div/div/div/h5/a
+      slug: https://nairobiexpressway.ke/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 2
+  country: Morocco
+  road_name: Morocco toll road
+  url_params:
+    url: https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="goto_top"]/div/div[1]/div[2]/div[3]/div/div/div/a
+      slug: https://www.adm.co.ma/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 3
+  country: Nigeria
+  road_name: Lekki-Ikoyi Link Bridge
+  url_params:
+    url: https://www.lcc.com.ng/tolltarrifs.php
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 0
+        rate_table2: 1
+  loader_params:
+    ext: json
+    type: json
+- id: 4
+  country: South Africa
+  road_name: weblinks
+  url_params:
+    url: http://www.n3tc.co.za/toll-tariffs/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="fl-post-13"]/div/div/div[3]/div/div/div/div/div/div[2]/div[1]/div/div/div/div/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 5
+  country: Tunisia
+  road_name: A1 Tunis Msaken
+  url_params:
+    url: https://www.tunisieautoroutes.tn/en/price/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 0
+        rate_table2: 1
+        rate_table3: 2
+  loader_params:
+    ext: json
+    type: json
+- id: 6
+  country: Tunisia
+  road_name: A1 South
+  url_params:
+    url: https://www.tunisieautoroutes.tn/en/price/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 3
+        rate_table2: 4
+        rate_table3: 5
+        rate_table4: 6
+        rate_table5: 7
+        rate_table6: 8
+        rate_table7: 9
+        rate_table8: 10
+        rate_table9: 11
+        rate_table10: 12
+        rate_table11: 13
+        rate_table12: 14
+  loader_params:
+    ext: json
+    type: json
+- id: 7
+  country: Tunisia
+  road_name: A3 Tunis Beja Boussalem
+  url_params:
+    url: https://www.tunisieautoroutes.tn/en/price/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 15
+        rate_table2: 16
+        rate_table3: 17
+  loader_params:
+    ext: json
+    type: json
+- id: 8
+  country: Tunisia
+  road_name: A1 Msaken Gabes
+  url_params:
+    url: https://www.tunisieautoroutes.tn/en/price/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 18
+        rate_table2: 19
+        rate_table3: 20
+  loader_params:
+    ext: json
+    type: json    
+- id: 9
+  country: Tunisia
+  road_name: A4 Tunis Bizarte
+  url_params:
+    url: https://www.tunisieautoroutes.tn/en/price/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 21
+        rate_table2: 22
+        rate_table3: 23
+  loader_params:
+    ext: json
+    type: json
+- id: 10
+  country: Uganda
+  road_name: Kampala Entebbe
+  url_params:
+    url: https://kee.go.ug/toll-fees/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 0
+  loader_params:
+    ext: json
+    type: json

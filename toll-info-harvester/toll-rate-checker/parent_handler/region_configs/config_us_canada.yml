@@ -1,0 +1,3570 @@
+- id: 1
+  country: US Canada
+  state: Alabama
+  road_name: Alabama River Parkway
+  url_params:
+    url: https://www.montgomeryexpressway.com/TollRates.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Commuter Vehicles: 0
+        Commercial Vehicles: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 2
+  country: US Canada
+  state: Alabama
+  road_name: Black Warrior Parkway
+  url_params:
+    url: https://www.tuscaloosabypass.com/TollRates.aspx
+    request_type: GET
+    kwargs:
+      proxy: false
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Commercial Vehicles: 1
+        Commuter Vehicles: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 3
+  country: US Canada
+  state: Alabama
+  road_name: Emerald Mountain Expressway Bridge
+  url_params:
+    url: https://www.emeraldmountainexpressway.com/TollRates.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Commercial Vehicles: 1
+        Commuter Vehicles: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 5
+  country: US Canada
+  state: Alaska
+  road_name: Whittier Tunnel
+  url_params:
+    url: https://dot.alaska.gov/creg/whittiertunnel/tolls.shtml
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 7
+  country: US Canada
+  state: California
+  road_name: 17-Mile drive (Pacific Grove)
+  url_params:
+    url: https://www.pebblebeach.com/17-mile-drive/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //p[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 8
+  country: US Canada
+  state: California
+  road_name: Eastern Toll Roads
+  url_params:
+    url: https://www.thetollroads.com/tolls/map-rates
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, 'ratecard')]
+      slug: https://www.thetollroads.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 9
+  country: US Canada
+  state: California
+  road_name: Golden Gate Bridge
+  url_params:
+    url: https://www.goldengate.org/bridge/tolls-payment/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 10
+  country: US Canada
+  state: California
+  road_name: Bata Bridges MTC
+  url_params:
+    url: https://mtc.ca.gov/about-mtc/authorities/bay-area-toll-authority-bata
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), 'BATA Toll Schedule for Toll Bridges')]
+      slug: https://mtc.ca.gov/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 13
+  country: US Canada
+  state: California
+  road_name: California Bridges
+  url_params:
+    url: https://511.org/driving/bridges/tolling-information
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      other_bay_area_bridges: 0
+      golden_gate_bridge: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 16
+  country: US Canada
+  state: California
+  road_name: S Bay Expy
+  url_params:
+    url: https://www.myfastrak.511sd.com/en/learn/toll-calculator
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //*[@class='o-standard-link'][contains(text(), 'toll schedule')]
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@class='o-standard-link'][contains(text(), 'toll schedule')]
+      slug: https://www.myfastrak.511sd.com/en/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: False
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 19
+  country: US Canada
+  state: Colorado
+  road_name: E-470
+  url_params:
+    url: https://www.e-470.com/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        2_Axle_Rates_All_Hours: 0
+        3_plus_Axle_Rates_12pm_9am: 2
+        3_plus_Axle_Rates_9am_12pm: 1
+        License_Plate: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 24
+  country: US Canada
+  state: Colorado
+  road_name: Northwest Parkway
+  url_params:
+    url: https://www.nwpky.com/tolls#toll-rates
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h3[text()='Current Toll Rates']/parent::div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 25
+  country: US Canada
+  state: Colorado
+  road_name: Pikes Peak Highway
+  url_params:
+    url: https://www.pikespeak.us.com/essentials/hours-and-fees/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        data/time: 0
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 26
+  country: US Canada
+  state: Delaware
+  road_name: Delaware Memorial Bridge
+  url_params:
+    url: https://www.delawarememorialbridge.com/toll-rates
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+        discount_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 27
+  country: US Canada
+  state: Delaware
+  road_name: Newark Toll Plaza I-95
+  url_params:
+    url: https://www.deldot.gov/public.ejs?command=PublicTollRateI95
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 28
+  country: US Canada
+  state: Florida
+  road_name: FDOT Panhandle
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Panhandle")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 29
+  country: US Canada
+  state: Florida
+  road_name: Card Sound
+  url_params:
+    url: http://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //li[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 30
+  country: US Canada
+  state: Florida
+  road_name: FDOT Central Florida
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Central Florida")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 31
+  country: US Canada
+  state: Florida
+  road_name: MDX
+  url_params:
+    url: https://gmx-way.com/help/toll-inquiries
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Toll_Rate_Schedule")]
+      slug: https://gmx-way.com
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: False
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 34
+  country: US Canada
+  state: Florida
+  road_name: Gasparilla Bridge
+  url_params:
+    url: https://giba.us/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[@class="row"]//li[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 35
+  country: US Canada
+  state: Florida
+  road_name: Pensacola Beach
+  url_params:
+    url: https://myescambia.com/pensacola-beach/waystothebeach
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[contains(text(), "toll")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 36
+  country: US Canada
+  state: Florida
+  road_name: Hammock Dunes Parkway Bridge
+  url_params:
+    url: https://dunescdd.org/express-card-program/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        cash_table: 0
+        discount_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 37
+  country: US Canada
+  state: Florida
+  road_name: Lee Roy Selmon Crosstown Expressway
+  url_params:
+    url: https://www.tampa-xway.com/toll-map-calculator/#
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        eastbound: 2
+        rate_table: 1
+        westbound: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 38
+  country: US Canada
+  state: Florida
+  road_name: CFX
+  url_params:
+    url: https://www.cfxway.com/for-travelers/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="post-7076"]/div/div/div[3]/div/div/div/div/div/div[2]/div/div/div[4]/div/p/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 41
+  country: US Canada
+  state: Florida
+  road_name: Mid-Bay Bridge Toll connector
+  url_params:
+    url: https://www.mid-bay.com/toll-information/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[@class="column_inner"]//p[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 42
+  country: US Canada
+  state: Florida
+  road_name: FDOT Northeast Florida
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Northeast Florida")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 43
+  country: US Canada
+  state: Florida
+  road_name: Osceola Parkway
+  url_params:
+    url: https://www.osceola.org/Community/Transportation-and-Transit/Toll-Roads
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Pay_by_Plate Rate: 1
+        Transponder_Rate: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 44
+  country: US Canada
+  state: Florida
+  road_name: Rickenbacker Causeway
+  url_params:
+    url: https://www.miamidade.gov/global/service.page?Mduid_service=ser1546631562188609
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 45
+  country: US Canada
+  state: Florida
+  road_name: Sanibel Causeway
+  url_params:
+    url: https://www.leegov.com/tolls/cost
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 46
+  country: US Canada
+  state: Florida
+  road_name: FDOT South Central Florida
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "South Central Florida")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 48
+  country: US Canada
+  state: Florida
+  road_name: FDOT South Florida
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "South Florida")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 49
+  country: US Canada
+  state: Florida
+  road_name: Venetian Way Causeway
+  url_params:
+    url: https://www.miamidade.gov/global/service.page?Mduid_service=ser1546631562188609
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 50
+  country: US Canada
+  state: Florida
+  road_name: FDOT West Central Florida
+  url_params:
+    url: https://floridasturnpike.com/tolls/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "West Central Florida")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 51
+  country: US Canada
+  state: Texas
+  road_name: BCTRA
+  url_params:
+    url: https://www.bctra-tx.com/page/rates
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 52
+  country: US Canada
+  state: Texas
+  road_name: TxTag Houston Area Tolls
+  url_params:
+    url: https://www.txtag.org/txtagstorefront/en/learnmore/houstonAreaTolls
+    request_type: GET
+    kwargs:
+      proxy: True
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 53
+  country: US Canada
+  state: Texas
+  road_name: TxTag Highway 249
+  url_params:
+    url: https://www.txtag.org/txtagstorefront/en/learnmore/houstonHighway249
+    request_type: GET
+    kwargs:
+      proxy: True
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        vehicles: 0
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 54
+  country: US Canada
+  state: Texas
+  road_name: Ride Metro HOV HOT Lanes
+  url_params:
+    url: https://www.ridemetro.org/riding-metro/hov-hot-express-lanes
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        I-45 North: 0
+        I-45 South: 1
+        US-59 North: 2
+        US-59 South: 3
+        US-290: 4
+        I-10 East: 5
+        I-10 West: 6
+  loader_params:
+    type: json
+    ext: json
+- id: 55
+  country: US Canada
+  state: Texas
+  road_name: FBCTRA
+  url_params:
+    url: https://www.fbctra.com/toll-roads/#tollroads
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Fort Bend Parkway Valid Tag: 0
+        Fort Bend Parkway Invalid Transaction Fleet: 1
+        Fort Bend Parkway Non-Revenue Vehicles: 2
+        Grand Parkway Valid Tag: 3
+        Grand Parkway Invalid Transaction Fleet: 4
+        Grand Parkway Non-Revenue Vehicles: 5
+        Westpark Tollway Valid Tag: 6
+        Direct Connector to Grand Parkway: 7
+        Westpark Tollway Invalid Transaction Fleet: 8
+        Westpark Tollway Non-Revenue Vehicles: 9
+  loader_params:
+    type: json
+    ext: json
+- id: 56
+  country: US Canada
+  state: Illinois
+  road_name: Chicago Skyway
+  url_params:
+    url: https://www.chicagoskyway.org/toll-information/#toll-rates
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rates: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 58
+  country: US Canada
+  state: Illinois
+  road_name: Illinois Tollway
+  url_params:
+    url: https://www.illinoistollway.com/toll-rates
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Jane Addams Memorial Tollway: 5
+        Tri-State Tollway: 6
+        Reagan Memorial Tollway: 7
+        Veterans Memorial Tollway: 8
+        Illinois Route 390 Tollway: 9
+  loader_params:
+    type: json
+    ext: json
+- id: 61
+  country: US Canada
+  state: Indiana
+  road_name: Indiana Toll Road
+  url_params:
+    url: https://www.indianatollroad.org/toll-calculator/rates/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //ul/li[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 62
+  country: US Canada
+  state: Indiana
+  road_name: Cline Avenue Bridge
+  url_params:
+    url: https://www.clineave.com/tolling
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        ez_pass: 0
+        pay_by_plate: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 63
+  country: US Canada
+  state: Kentucky
+  road_name: Riverlink
+  url_params:
+    url: https://riverlink.com/tolling-options-rates/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //a[contains(@title, "Toll Rates")]
+      attrs: href
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 64
+  country: US Canada
+  state: Louisiana
+  road_name: Lake Pontchartrain Causeway
+  url_params:
+    url: https://thecauseway.us/toll-tags/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 65
+  country: US Canada
+  state: Louisiana
+  road_name: Louisiana Highway 1
+  url_params:
+    url: https://www.geauxpass.com/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "LA1 Toll Rates")]
+      slug: https://www.geauxpass.com/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 66
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 1
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 1")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 67
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 2
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 2")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 68
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 3
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 3")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 69
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 4
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 4")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 70
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 5
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 5")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 71
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 6
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 6")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 72
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 7
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 7")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 73
+  country: US Canada
+  state: Maine
+  road_name: Maine Turnpike Class 8
+  url_params:
+    url: https://www.maineturnpike.com/Traveler-Services/Tolls.aspx
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //tr[@class="even"]//a[contains(text(), "Class 8")]
+      slug: https://www.maineturnpike.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 74
+  country: US Canada
+  state: Maryland
+  road_name: Francis Scott Key Bridge
+  url_params:
+    url: https://mdta.maryland.gov/key-bridge-rates-i-695
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        E-ZPass: 0
+        Non-E-ZPass: 1
+        Video Rates: 2
+        Commercial Vehicle E-ZPass: 3
+        Commercial Vehicle Video Rates: 4
+  loader_params:
+    type: json
+    ext: json
+- id: 75
+  country: US Canada
+  state: Maryland
+  road_name: I-95 Express lanes
+  url_params:
+    url: https://mdta.maryland.gov/TollRatesTables
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Baltimore Harbor Tunnel: 0
+        William Preston Lane Jr. Memorial: 1
+        John F. Kennedy Memorial Highway: 2
+        Nice/Middleton Memorial Bridge: 3
+        Thomas J. Hatem Memorial Bridge: 4
+        I-95 Express Toll Lanes: 5
+        I-95 Northbound time: 6
+        I-95 southbound time: 7
+  loader_params:
+    type: json
+    ext: json
+- id: 76
+  country: US Canada
+  state: Maryland
+  road_name: Millard Tydings Memorial Bridge
+  url_params:
+    url: https://en.wikipedia.org/wiki/Millard_E._Tydings_Memorial_Bridge
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="mw-content-text"]/div[1]/p[3]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 77
+  country: US Canada
+  state: Maryland
+  road_name: Old Town Low Water Bridge
+  url_params:
+    url: http://www.oldtownbridge.com/rates.htm
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 79
+  country: US Canada
+  state: Massachusetts
+  road_name: Tunnels and Bridges
+  url_params:
+    url: https://www.ezdrivema.com/TollCalculator
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        E-ZPass: 2
+        Pay By Plate: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 80
+  country: US Canada
+  state: Texas
+  road_name: Anzalduas International Bridge
+  url_params:
+    url: https://www.mcallen.net/departments/bridge/anzalduas
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 81
+  country: US Canada
+  state: Texas
+  road_name: Good Neighbor, Ysleta-Zaragoza Bridge
+  url_params:
+    url: https://pdnuno.com/travelers/frequently-asked-questions
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="main"]/section/div/div/div/ul
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 82
+  country: US Canada
+  state: Texas
+  road_name: Hidalgo International Bridge
+  url_params:
+    url: https://www.mcallen.net/departments/bridge/mcallen-hidalgo
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 83
+  country: US Canada
+  state: Texas
+  road_name: Starr-Camargo Bridge
+  url_params:
+    url: https://starrbridge.com/rates-regulations/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[h2[contains(., 'Rates & Regulations')]]/..
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 84
+  country: US Canada
+  state: Michigan
+  road_name: Detroit Windsor Tunnel
+  url_params:
+    url: https://www.dwtunnel.com/TollRates.aspx
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Passenger Vehicles: 0
+        Commercial Vehicles: 1
+        Nexpress Passenger Vehicles: 2
+        Nexpress Commercial Vehicles: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 85
+  country: US Canada
+  state: Michigan
+  road_name: Grosse Ile Bridge
+  url_params:
+    url: https://www.grosseile.com/grosse_ile_toll_bridge/grosse_ile_toll_bridge_information_page/index.php
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //a[contains(@href, "Toll Bridge Fares One Way")]
+      attrs: href
+      slug: https://www.grosseile.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 86
+  country: US Canada
+  state: Michigan
+  road_name: Mackinac Bridge
+  url_params:
+    url: https://www.mackinacbridge.org/fares-traffic/fare-schedule/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //a[contains(@href, "Brochure")]
+      attrs: href
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 87
+  country: US Canada
+  state: Minnesota
+  road_name: International Falls Toll Bridge
+  url_params:
+    url: https://www.ezbordercrossing.com/travel-resources/international-bridge-tolls/international-falls-bridge-toll/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 88
+  country: US Canada
+  state: Nebraska
+  road_name: Plattsmouth Bridge Iowa
+  url_params:
+    url: https://en.wikipedia.org/wiki/Plattsmouth_Bridge
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //tr[th[contains(text(), "Toll")]]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 89
+  country: US Canada
+  state: New Hampshire
+  road_name: NHDOT
+  url_params:
+    url: https://www.dot.nh.gov/about-nh-dot/divisions-bureaus-districts/turnpikes
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll Rate")]
+      slug: https://www.dot.nh.gov/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 91
+  country: US Canada
+  state: New Hampshire
+  road_name: Mt. Washington Summit Road
+  url_params:
+    url: https://mt-washington.com/drive-yourself/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[contains(@class, "prices__list")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 93
+  country: US Canada
+  state: New Jersey
+  road_name: Atlantic City Expressway
+  url_params:
+    url: https://www.sjta.com/maps-tolls-esp#TollSchedule
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Pleasantville: 0
+        Egg Harbor: 1
+        Route 9 (Exit 5): 2
+        Pamona (Exit 9): 3
+        Mays Landing (Exit 12): 4
+        Route 50 (Exit 17): 5
+        Hammonton (Exit 28): 6
+        Winslow (Exit 33): 7
+        Williamstown (Exit 38): 8
+        Berlin - Cross Keys (Exit 41): 9
+  loader_params:
+    type: json
+    ext: json
+- id: 94
+  country: US Canada
+  state: New Jersey
+  road_name: Dingman Ferry Bridge
+  url_params:
+    url: http://dcdbc.com/ratesandrestr.php
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 95
+  country: US Canada
+  state: New Jersey
+  road_name: Margate Bridge
+  url_params:
+    url: https://downbeachexpress.com/fare-schedule
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id='bs-3']//img
+      slug: "https:"
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 96
+  country: US Canada
+  state: New Jersey
+  road_name: Delaware River Joint Toll Bridges
+  url_params:
+    url: https://www.drjtbc.org/currenttolls
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 97
+  country: US Canada
+  state: New Jersey
+  road_name: Delaware River Port Authority
+  url_params:
+    url: https://www.drpa.org/travel/toll-schedule.html
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 98
+  country: US Canada
+  state: New Jersey
+  road_name: Burlington County Bridges
+  url_params:
+    url: http://www.bcbridges.org/toll-rates-e-zpass/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 99
+  country: US Canada
+  state: New Jersey
+  road_name: Cape May County Bridges
+  url_params:
+    url: https://capemaycountynj.gov/657/Toll-Schedule
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 100
+  country: US Canada
+  state: New York
+  road_name: Nassau County Bridge Authority
+  url_params:
+    url: https://www.ncbaabb.com/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll & Fee Schedule")]
+      slug: https://www.ncbaabb.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 101
+  country: US Canada
+  state: New York
+  road_name: NYSBA
+  url_params:
+    url: https://nysba.ny.gov/toll-rates
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 102
+  country: US Canada
+  state: New York
+  road_name: WEB MTA
+  url_params:
+    url: https://new.mta.info/tolls/vehicle-types
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "full tolling schedule")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 104
+  country: US Canada
+  state: New York
+  road_name: PANYNJ
+  url_params:
+    url: https://www.panynj.gov/bridges-tunnels/en/tolls.html
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 106
+  country: US Canada
+  state: New York
+  road_name: Ogdensburg-Prescott Bridge
+  url_params:
+    url: https://ogdensport.com/?page_id=199
+    request_type: GET
+    kwargs:
+      proxy: True
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 107
+  country: US Canada
+  state: New York
+  road_name: Peace Bridge
+  url_params:
+    url: https://www.peacebridge.com/index.php/autos-passenger-vehicles/tolls
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 108
+  country: US Canada
+  state: New York
+  road_name: Prospect Mountain Vet. Memorial Highway
+  url_params:
+    url: https://www.lakegeorge.com/things-to-do/prospect-mountain-drive/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //li[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 109
+  country: US Canada
+  state: New York
+  road_name: Niagara Falls Bridge Commission
+  url_params:
+    url: https://www.niagarafallsbridges.com/crossing-info/toll-cost-vehicle-definitions
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 110
+  country: US Canada
+  state: New York
+  road_name: Seaway International Bridge
+  url_params:
+    url: https://sibc.ca/toll-rates-2/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, "tollrates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 118
+  country: US Canada
+  state: New York
+  road_name: Whiteface Mountain Vet. Memorial Highway
+  url_params:
+    url: https://whiteface.com/todo/whiteface-veterans-memorial-highway/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 120
+  country: US Canada
+  state: North Carolina
+  road_name: Monroe Expwy
+  url_params:
+    url: https://www.ncquickpass.com/roads-rates/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Monroe Expressway Toll Rate Schedule")]
+      slug: https://www.ncquickpass.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 121
+  country: US Canada
+  state: North Carolina
+  road_name: Triangle Expwy
+  url_params:
+    url: https://www.ncquickpass.com/roads-rates/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Triangle Expressway Toll Rate Schedule")]
+      slug: https://www.ncquickpass.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 122
+  country: US Canada
+  state: Nova Scotia
+  road_name: Angus L. Macdonald Bridge
+  url_params:
+    url: https://halifaxharbourbridges.ca/crossing/rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        vehicle_type: 0
+        axles_based: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 123
+  country: US Canada
+  state: Nova Scotia
+  road_name: Cobequid Pass
+  url_params:
+    url: https://www.cobequidpass.com/tollfees
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        cash: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 126
+  country: US Canada
+  state: Ontario
+  road_name: Blue Water Bridge
+  url_params:
+    url: https://bluewaterbridge.ca/toll-rates/
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Other_table: 2
+        oversized_table: 1
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 127
+  country: US Canada
+  state: Ontario
+  road_name: Thousand Islands Bridge
+  url_params:
+    url: http://www.tibridge.com/crossing-the-bridge/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 129
+  country: US Canada
+  state: Oregon
+  road_name: Bridge of the Gods
+  url_params:
+    url: https://portofcascadelocks.org/bridge-of-the-gods/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 130
+  country: US Canada
+  state: Oregon
+  road_name: Hood River Bridge
+  url_params:
+    url: https://www.portofhoodriver.com/hood-river-bridge
+    request_type: GET
+    kwargs:
+      selenium: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 133
+  country: US Canada
+  state: Pennsylvania
+  road_name: Pennsylvania Turnpike
+  url_params:
+    url: https://www.paturnpike.com/toll-calculator/toll-schedules
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="Content_C050_Col02"]/div/ul[1]/li/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 134
+  country: US Canada
+  state: Prince Edward Island
+  road_name: Confederation Bridge
+  url_params:
+    url: https://www.confederationbridge.com/tolls-fees
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 135
+  country: US Canada
+  state: Puerto Rico
+  road_name: PR-20
+  url_params:
+    url: https://act.dtop.pr.gov/tarifas/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+    kwargs:
+      xpath: //*[@id="wptb-table-id-5960"]/table
+  transformer_params:
+    type: dataframe
+  loader_params:
+    type: json
+    ext: json
+- id: 136
+  country: US Canada
+  state: Puerto Rico
+  road_name: PR-5
+  url_params:
+    url: https://metropistas.com/mapas-y-tarifas/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //*[@id='post-13084']//img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 140
+  country: US Canada
+  state: Quebec
+  road_name: A25 Bridge
+  url_params:
+    url: https://a25.com/en/operation/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), 'Fee Schedule') and contains(text(), 'Gazette Officielle')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 141
+  country: US Canada
+  state: Quebec
+  road_name: A30
+  url_params:
+    url: https://a30express.com/en/fees-categories/toll-fees-payment
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Fee-Schedule")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 142
+  country: US Canada
+  state: Rhode Island
+  road_name: Newport Pell Bridge
+  url_params:
+    url: https://www.ritba.org/tolls-2/
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+  extractor_params:
+    type: dataframe
+    kwargs:
+      selenium: true
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Newport Pell Bridge: 0
+        E-ZPass Discount Plans: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 143
+  country: US Canada
+  state: South Carolina
+  road_name: Southern Connector tag rate
+  url_params:
+    url: https://southernconnector.com/rates-palpass.html
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        five_axle: 3
+        four_axle: 2
+        six_axle: 4
+        three_axle: 1
+        two_axle: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 144
+  country: US Canada
+  state: Texas
+  road_name: Mobility Authority
+  url_params:
+    url: https://www.mobilityauthority.com/pay-your-toll/rates/calculate
+    request_type: GET
+    kwargs:
+      use_cloudscraper: True
+      verify: false
+      proxy: true
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        183A: 0
+        290 Toll: 1
+        71 Toll: 2
+        45SW: 3
+        183Toll: 4
+  loader_params:
+    type: json
+    ext: json
+- id: 145
+  country: US Canada
+  state: Texas
+  road_name: Alliance International Bridge
+  url_params:
+    url: https://cityofdonna.org/185/International-Bridge-Corporation
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 146
+  country: US Canada
+  state: Texas
+  road_name: B & M International Bridge
+  url_params:
+    url: https://ftp.txdot.gov/pub/txdot-info/iro/lrgv/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/pre/a[19]
+      slug: https://ftp.txdot.gov/pub/txdot-info/iro/lrgv/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 147
+  country: US Canada
+  state: Texas
+  road_name: City of Laredo International Bridge System
+  url_params:
+    url: https://www.cityoflaredo.com/departments/bridge-system
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll Fees")]
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 148
+  country: US Canada
+  state: Texas
+  road_name: NTTA
+  url_params:
+    url: https://www.ntta.org/plan-your-trip
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll Rate Charts")]
+      slug: https://www.ntta.org/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 149
+  country: US Canada
+  state: Texas
+  road_name: Del Rio-Ciudad Acuna International Bridge
+  url_params:
+    url: https://www.cityofdelrio.com/government/departments/international-bridge/international-bridge-toll-rates
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //span[contains(text(), 'Toll Rates')]/ancestor::h1/following::img[1]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 150
+  country: US Canada
+  state: Texas
+  road_name: DFW Connector spring
+  url_params:
+    url: https://ftp.dot.state.tx.us/pub/txdot-info/dal/texpress/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/pre/a[12]
+      slug: https://ftp.dot.state.tx.us/pub/txdot-info/dal/texpress/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 151
+  country: US Canada
+  state: Texas
+  road_name: DFW Connector summer
+  url_params:
+    url: https://ftp.dot.state.tx.us/pub/txdot-info/dal/texpress/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: /html/body/pre/a[13]
+      slug: https://ftp.dot.state.tx.us/pub/txdot-info/dal/texpress/
+      verify: false
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 152
+  country: US Canada
+  state: Texas
+  road_name: Eagle Pass International Bridge
+  url_params:
+    url: https://www.eaglepasstx.us/206/Services-Tolls
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 153
+  country: US Canada
+  state: Texas
+  road_name: Cameron County International Bridges
+  url_params:
+    url: https://www.ccibstx.us/toll-rates
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //section[contains(@class, 'toll-fares')]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 154
+  country: US Canada
+  state: Texas
+  road_name: International Parkway
+  url_params:
+    url: https://en.wikipedia.org/wiki/International_Parkway
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    type: json
+    ext: json
+- id: 155
+  country: US Canada
+  state: Texas
+  road_name: TxTag Austin Area Tolls
+  url_params:
+    url: https://www.txtag.org/txtagstorefront/en/learnmore/austinAreaTolls
+    request_type: GET
+    kwargs:
+      proxy: True
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        vehicles: 0
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 156
+  country: US Canada
+  state: Texas
+  road_name: netrma
+  url_params:
+    url: https://www.netrma.org/net-rma-policies/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, 'Toll-Rate')]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 157
+  country: US Canada
+  state: Texas
+  road_name: Pharr-Reynosa International Bridge
+  url_params:
+    url: https://bridge.pharr-tx.gov/crossing-programs/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        reg_rates: 0
+        avi_rates: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 159
+  country: US Canada
+  state: Texas
+  road_name: Progreso International Bridge
+  url_params:
+    url: https://nuevo-progreso.webflow.io/progreso-tourist-info/crossing-to-nuevo-progreso
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //p[contains(., 'toll')]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 160
+  country: US Canada
+  state: Texas
+  road_name: Roma-Ciudad Miguel International Bridge
+  url_params:
+    url: https://starrcountybridge.com/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //p[contains(., "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 161
+  country: US Canada
+  state: Texas
+  road_name: San Luis Pass-Vacek Toll Bridge
+  url_params:
+    url: https://en.wikipedia.org/wiki/San_Luis_Pass_(Galveston_Island)
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //p[contains(., 'toll fee')]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 162
+  country: US Canada
+  state: Texas
+  road_name: SH 130 Extension Seg 5_6
+  url_params:
+    url: https://www.mysh130.com/about/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //p[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 163
+  country: US Canada
+  state: Texas
+  road_name: CCRMA SH 550
+  url_params:
+    url: https://ccrma.org/project/sh-550/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll Rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 165
+  country: US Canada
+  state: Utah
+  road_name: Adams Avenue Parkway
+  url_params:
+    url: https://aaptoll.com/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h2[contains(text(),"Pricing")]/ancestor::section
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 167
+  country: US Canada
+  state: Vermont
+  road_name: Burke Mountain Toll Road
+  url_params:
+    url: https://www.skiburke.com/visit-burke/accommodations/burke-campground/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        camp_rate: 0
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 168
+  country: US Canada
+  state: Vermont
+  road_name: Equinox Sky Line Drive
+  url_params:
+    url: https://equinoxmountain.com/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h4[span[contains(text(),"PRICES")]]/following-sibling::div//p
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 169
+  country: US Canada
+  state: Vermont
+  road_name: Mt. Mansfield Toll Road
+  url_params:
+    url: https://www.stowe.com/explore-the-resort/activities-and-events/auto-toll-road.aspx?tc_1=2
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h2[contains(text(),"Pricing")]/following-sibling::div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 171
+  country: US Canada
+  state: Virginia
+  road_name: RMTA Boulevard Bridge
+  url_params:
+    url: https://www.rmtaonline.org/roadways/boulevard-bridge/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h2[contains(text(), "Toll Rates")]/parent::div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 172
+  country: US Canada
+  state: Virginia
+  road_name: Chesapeake Expressway
+  url_params:
+    url: https://www.cityofchesapeake.net/2982/Chesapeake-Expressway/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        regular_tolls: 0
+        peak_weekends: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 173
+  country: US Canada
+  state: Virginia
+  road_name: Dominion Boulevard Veterans Bridge
+  url_params:
+    url: https://www.cityofchesapeake.net/966/Toll-Schedule
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 174
+  country: US Canada
+  state: Virginia
+  road_name: RMTA Downtown Expressway
+  url_params:
+    url: https://www.rmtaonline.org/roadways/downtown-expressway/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h2[contains(text(), "Toll Rates")]/parent::div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 175
+  country: US Canada
+  state: Virginia
+  road_name: Elizabeth River Tunnels
+  url_params:
+    url: https://www.driveert.com/#/about-tollrates
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //img[contains(@src, "Toll")]
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Toll")]
+      slug: https://www.driveert.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 176
+  country: US Canada
+  state: Virginia
+  road_name: George P Coleman Toll Bridge
+  url_params:
+    url: https://law.lis.virginia.gov/admincode/title24/agency30/chapter620/section30/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rates: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 177
+  country: US Canada
+  state: Virginia
+  road_name: Pocahontas Parkway Airport Connector
+  url_params:
+    url: https://www.pocahontas895.com/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 178
+  country: US Canada
+  state: Virginia
+  road_name: RMTA Powhite Parkway
+  url_params:
+    url: https://www.rmtaonline.org/roadways/powhite-parkway/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //h2[contains(text(), "Toll Rates")]/parent::div
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 179
+  country: US Canada
+  state: Virginia
+  road_name: Powhite Parkway Extension
+  url_params:
+    url: https://law.lis.virginia.gov/admincode/title24/agency30/chapter620/section30/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rates: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 180
+  country: US Canada
+  state: Virginia
+  road_name: South Norfolk Jordan Bridge
+  url_params:
+    url: https://snjb.net/tolling/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Rates")]
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: image
+    ext: jpg
+- id: 181
+  country: US Canada
+  state: Washington
+  road_name: SR 520 Bridge tolling
+  url_params:
+    url: https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/sr-520-bridge-tolling
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        five_axles_weekday: 6
+        five_axles_weekend: 7
+        four_axles_weekday: 4
+        four_axles_weekend: 5
+        six_axles_weekday: 8
+        six_axles_weekend: 9
+        three_axles_weekday: 2
+        three_axles_weekend: 3
+        two_axles_weekday: 0
+        two_axles_weekend: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 182
+  country: US Canada
+  state: Washington
+  road_name: SR 99 Tunnel
+  url_params:
+    url: https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/sr-99-tunnel-tolling
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        five_axles: 4
+        four_axles: 3
+        six_axles: 5
+        three_axles: 2
+        two_axles_weekday: 0
+        two_axles_weekend: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 183
+  country: US Canada
+  state: Washington
+  road_name: Tacoma Narrows Bridge
+  url_params:
+    url: https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 184
+  country: US Canada
+  state: West Virginia
+  road_name: West Virginia Turnpike
+  url_params:
+    url: https://transportation.wv.gov/Turnpike/travel_resources/Pages/Toll-Rates-2025.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 185
+  country: US Canada
+  state: West Virginia
+  road_name: Newell Toll Bridge
+  url_params:
+    url: https://en.wikipedia.org/wiki/Wayne_Six_Toll_Bridge
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //tr[th[contains(text(), "Toll")]]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 186
+  country: US Canada
+  state: West Virginia
+  road_name: Memorial Bridge
+  url_params:
+    url: https://parkersburgbridgepartners.com/tolling-rates-2/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Toll")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 201
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Sam Houston Tollway
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Sam+Houston+Tollway
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Clockwise: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 202
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Hardy Toll Road
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Hardy+Toll+Road
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        North: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 203
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Westpark Tollway
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Westpark+Tollway
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        East: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 204
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Ft Bend Extension
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Ft.+Bend+Extension
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        North: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 205
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Tomball Tollway
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Tomball+Tollway
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        North: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 206
+  country: US Canada
+  state: Texas
+  road_name: HCTRA Katy Managed Lanes
+  url_params:
+    url: https://www.hctra.org/TollRates?tollRoad=Katy+Managed+Lanes
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //a[contains(@href, "Katy_Toll_Sched")]
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Katy_Toll_Sched")]
+      slug: https://www.hctra.org/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 207
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 1
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 1") and contains(text(), "Passenger Cars")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 208
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 2
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 2") and contains(text(), "Trucks")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 209
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 3
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 3") and contains(text(), "Trucks")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 210
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 4
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 4") and contains(text(), "Trucks")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 211
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 5
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 5") and contains(text(), "Trucks")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 212
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class 6
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class 6") and contains(text(), "Trucks")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 213
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class B2
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class B2") and contains(text(), "Buses")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 214
+  country: US Canada
+  state: New Jersey
+  road_name: NJTP Class B3
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Class B3") and contains(text(), "Buses")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 215
+  country: US Canada
+  state: New Jersey
+  road_name: GSP Cash
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "GSP") and contains(text(), "Cash")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 216
+  country: US Canada
+  state: New Jersey
+  road_name: GSP E-ZPass
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "GSP") and contains(text(), "E-ZPass Rates")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 217
+  country: US Canada
+  state: New Jersey
+  road_name: GSP Off Peak
+  url_params:
+    url: https://www.njta.com/toll-calculator
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "GSP") and contains(text(), "Off-Peak E-ZPass")]
+      slug: https://www.njta.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 218
+  country: US Canada
+  state: Texas
+  road_name: DFW Airport
+  url_params:
+    url: https://www.dfwairport.com/park/terminal/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 220
+  country: US Canada
+  state: Michigan
+  road_name: Ambassador Bridge Commercial Rates
+  url_params:
+    url: https://www.ambassadorbridge.com/commercial/commercial-toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        table_1: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 221
+  country: US Canada
+  state: Michigan
+  road_name: Ambassador Bridge Auto Rates
+  url_params:
+    url: https://www.ambassadorbridge.com/auto-toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        table_1: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 222
+  country: US Canada
+  state: Michigan
+  road_name: Blue Water Bridge
+  url_params:
+    url: https://www.michigan.gov/mdot/programs/bridges-and-structures/blue-water-bridge/toll-rates
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        table_1: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 223
+  country: US Canada
+  state: Ontario
+  road_name: ETR 407 Motorcycle
+  url_params:
+    url: https://www.407etr.com/en/rate-chart-motorcycle
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        WB Weekdays: 0
+        WB Weekends: 1
+        EB Weekdays: 2
+        EB Weekends: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 224
+  country: US Canada
+  state: Ontario
+  road_name: ETR 407 Light Vehicle
+  url_params:
+    url: https://www.407etr.com/en/rate-chart-light
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        WB Weekdays: 0
+        WB Weekends: 1
+        EB Weekdays: 2
+        EB Weekends: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 225
+  country: US Canada
+  state: Ontario
+  road_name: ETR 407 Medium Vehicle
+  url_params:
+    url: https://www.407etr.com/en/rate-chart-medium
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        WB Weekdays: 0
+        WB Weekends: 1
+        EB Weekdays: 2
+        EB Weekends: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 226
+  country: US Canada
+  state: Ontario
+  road_name: ETR 407 Heavy Single
+  url_params:
+    url: https://www.407etr.com/en/rate-chart-heavy
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        WB Weekdays: 0
+        WB Weekends: 1
+        EB Weekdays: 2
+        EB Weekends: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 227
+  country: US Canada
+  state: Ontario
+  road_name: ETR 407 Heavy Multi
+  url_params:
+    url: https://www.407etr.com/en/rate-chart-multi
+    request_type: GET
+    kwargs:
+      proxy_prd: true
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        WB Weekdays: 0
+        WB Weekends: 1
+        EB Weekdays: 2
+        EB Weekends: 3
+  loader_params:
+    type: json
+    ext: json
+- id: 228
+  country: US Canada
+  state: Michigan
+  road_name: Bay City Bridges
+  url_params:
+    url: https://baycitybridgepartners.com/rates/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Tolling-chart")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 229
+  country: US Canada
+  state: Michigan
+  road_name: Sault Ste Marie International Bridge Auto Rates
+  url_params:
+    url: https://www.saultbridge.com/toll-rates-auto/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 230
+  country: US Canada
+  state: Michigan
+  road_name: Sault Ste Marie International Bridge Commercial Rates
+  url_params:
+    url: https://www.saultbridge.com/toll-rates-commercial/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 231
+  country: US Canada
+  state: California
+  road_name: Orange County Eastbound
+  url_params:
+    url: https://www.91expresslanes.com/general-info/toll-schedules/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //h3[contains(text(),"Eastbound")]/following-sibling::div/a
+      slug: https://www.91expresslanes.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 232
+  country: US Canada
+  state: California
+  road_name: Orange County Westbound
+  url_params:
+    url: https://www.91expresslanes.com/general-info/toll-schedules/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //h3[contains(text(),"Westbound")]/following-sibling::div/a
+      slug: https://www.91expresslanes.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 233
+  country: US Canada
+  state: California
+  road_name: Orange County Holidays
+  url_params:
+    url: https://www.91expresslanes.com/general-info/toll-schedules/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //h3[contains(text(),"Day")]/following-sibling::div/a
+      slug: https://www.91expresslanes.com
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 234
+  country: US Canada
+  state: California
+  road_name: Riverside County
+  url_params:
+    url: https://www.91expresslanes.com/general-info/toll-schedules/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        Westbound: 0
+        Eastbound: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 235
+  country: US Canada
+  state: Colorado
+  road_name: Colorado Express Lanes Info Status
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/use
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@title, "Infographic")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 236
+  country: US Canada
+  state: Colorado
+  road_name: US 36 Federal Boulevard to Table Mesa Drive
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/us-36-express-lanes
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 237
+  country: US Canada
+  state: Colorado
+  road_name: C-470 I-25 to Wadsworth Boulevard
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/c470
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 238
+  country: US Canada
+  state: Colorado
+  road_name: I-70 Express Lanes Idaho Springs to Empire
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/westbound-i-70-mountain-express-lane
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 239
+  country: US Canada
+  state: Colorado
+  road_name: I-70 Express Lanes Evergreen to Idaho Springs
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/eastbound-i-70-mountain-express-lane
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 240
+  country: US Canada
+  state: Colorado
+  road_name: I-25 Downtown Denver to US 36
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/i-25-central-express-lanes
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 241
+  country: US Canada
+  state: Colorado
+  road_name: I-25 US 36 to E-470
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/i-25-express-lanes-us-36-to-e-470-northwest-parkway
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 242
+  country: US Canada
+  state: Colorado
+  road_name: I-25 Berthoud to Fort Collins
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/i-25-north-express-lanes-johnstown-to-fort-collins
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 243
+  country: US Canada
+  state: Colorado
+  road_name: I-25 North Express Lanes Mead to Berthoud
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/i-25-north-express-lanes-mead-to-berthoud
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 244
+  country: US Canada
+  state: Colorado
+  road_name: I-25 Monument to Castle Rock
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/i-25-south-gap
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 245
+  country: US Canada
+  state: Colorado
+  road_name: I-70 I-25 to Chambers Road
+  url_params:
+    url: https://www.codot.gov/programs/expresslanes/central-70-express-lanes
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "toll-rates")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 246
+  country: US Canada
+  state: Illinois
+  road_name: Houbolt Road Extension
+  url_params:
+    url: https://houboltroadextension.com/tolling/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //h2[contains(., 'Toll rates effective')]/../../following-sibling::div//img
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 247
+  country: US Canada
+  state: Louisiana
+  road_name: Belle Chasse
+  url_params:
+    url: https://www.geauxpass.com/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Belle Chase Toll Rates")]
+      slug: https://www.geauxpass.com/
+  transformer_params:
+    type: pdf
+    kwargs:
+      verify: false
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 248
+  country: US Canada
+  state: South Carolina
+  road_name: Southern Connector Cash rate
+  url_params:
+    url: https://southernconnector.com/rates-cash.html
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        five_axle: 3
+        four_axle: 2
+        six_axle: 4
+        three_axle: 1
+        two_axle: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 249
+  country: US Canada
+  state: Virginia
+  road_name: Dulles Toll Road
+  url_params:
+    url: https://www.dullestollroad.com/toll-rates-electronic-payment-and-pay-plate
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Rates")]
+      slug: https://www.dullestollroad.com/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 250
+  country: US Canada
+  state: Virginia
+  road_name: Chesapeake Bay Bridge
+  url_params:
+    url: https://www.cbbt.com/tolls/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //div[contains(@id, 'toll-calculator')]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 251
+  country: US Canada
+  state: Florida
+  road_name: Broad Causeway
+  url_params:
+    url: https://www.bayharborislands-fl.gov/436/Shepard-Broad-Causeway-SunPass-Toll-Info
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(text(), "Toll Rates")]
+      slug: https://www.bayharborislands-fl.gov/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 252
+  country: US Canada
+  state: Nebraska
+  road_name: Bellevue Toll Bridge
+  url_params:
+    url: https://bellevuebridge.net/toll-fees/
+    request_type: GET
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@alt, "Toll Charges")]
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg
+- id: 253
+  country: US Canada
+  state: Nevada
+  road_name: Valley of Fire Toll Road
+  url_params:
+    url: https://www.valley-of-fire.com/park-information/
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //li[contains(text(), "$")]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 254
+  country: US Canada
+  state: New York
+  road_name: Thousand Islands Bridge
+  url_params:
+    url: http://www.tibridge.com/crossing-the-bridge/toll-rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 255
+  country: US Canada
+  state: Texas
+  road_name: MCTRA
+  url_params:
+    url: https://www.hctra.org/MCTRA_Toll_Rates_2025
+    request_type: GET
+    kwargs:
+      proxy: true
+      verify: false
+      selenium: true
+      wait_element_xpath: //img[contains(@src, "MCTRA_Toll_Rates")]
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "MCTRA_Toll_Rates")]
+      slug: https://www.hctra.org/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: jpg

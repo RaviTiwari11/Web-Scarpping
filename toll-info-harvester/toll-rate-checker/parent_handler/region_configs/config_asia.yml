@@ -1,0 +1,1634 @@
+- id: 4
+  country: Israel
+  road_name: Carmel Tunnel
+  url_params:
+    url: https://www.carmeltunnels.co.il/rates/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    ext: json
+    type: json
+- id: 12
+  country: Thailand
+  road_name: Si Rat Expressway (Expressway Stage 2)
+  url_params:
+    url: https://expressway.bemplc.co.th/Rate?id=1
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 13
+  country: Thailand
+  road_name: Si Rat Expressway - Outer Ring Road
+  url_params:
+    url: https://expressway.bemplc.co.th/Rate?id=4
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 14
+  country: Thailand
+  road_name: Udon Ratthaya Expressway (Bang Pa-In - Pak Kret Expressway)
+  url_params:
+    url: https://expressway.bemplc.co.th/Rate?id=5
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 15
+  country: Thailand
+  road_name: Chalerm Maha Nakhon Expressway (Expressway Stage 1)
+  url_params:
+    url: https://expressway.bemplc.co.th/Rate?id=2
+    request_type: GET
+    kwargs:
+      selenium: true
+      wait_element_xpath: //table
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 16
+  country: Thailand
+  road_name: Don Muang Tollway
+  url_params:
+    url: https://www.tollway.co.th/en/our-services/toll-rates
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table1: 0
+        rate_table2: 1
+  loader_params:
+    ext: json
+    type: json
+- id: 17
+  country: UAE
+  road_name: Aber toll system
+  url_params:
+    url: https://aber.rak.ae/EN/Fees.aspx
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 18
+  country: India
+  state: TNRDC
+  road_name: CORR
+  url_params:
+    url: https://tnrdc.com/toll-rates/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //*[@id="wc-shortcodes-tab-corr"]/a
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 19
+  country: India
+  state: TNRDC
+  road_name: ECR
+  url_params:
+    url: https://tnrdc.com/toll-rates/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    type: json
+    ext: json
+- id: 20
+  country: India
+  state: TNRDC
+  road_name: ITEL
+  url_params:
+    url: https://tnrdc.com/toll-rates/
+    request_type: GET
+    kwargs:
+      verify: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 21
+  country: India
+  state: Kerela
+  road_name: KSRDC
+  url_params:
+    url: https://web.rbdck.com/index.php/toll-collection/
+    request_type: GET
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 1
+  loader_params:
+    type: json
+    ext: json
+- id: 22
+  country: Bangladesh
+  road_name: Bangabandhu Bridge
+  url_params:
+    url: https://bba.gov.bd/site/page/4093c137-8d48-46db-a1cb-54aaf5924a5c/-
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 23
+  country: Bangladesh
+  road_name: Bangabandhu Sheikh Mujibur Rahman Tunnel
+  url_params:
+    url: https://bba.gov.bd/site/page/d516e1e7-8a7c-4e8e-9efb-28661bb97f08/-
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 24
+  country: Bangladesh
+  road_name: Dhaka Elevated Expressway
+  url_params:
+    url: https://bba.gov.bd/site/page/a45b54e2-3cd1-4c1c-942d-6daa8665d00a/-
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 25
+  country: Bangladesh
+  road_name: Muktarpur Bridge
+  url_params:
+    url: https://bba.gov.bd/site/page/9de2e98e-f75a-4d15-96d1-fa4e37cf1cd1/-
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 26
+  country: Bangladesh
+  road_name: Padma Bridge
+  url_params:
+    url: https://bba.gov.bd/site/page/bf65b754-1d6f-41cd-8a02-8e2542b7651f/-
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 27
+  country: Laos
+  road_name: Vang Vieng Expressway
+  url_params:
+    url: https://www.hobomaps.com/Lao-ChinaExpresswayInfo.html
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: /html/body
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 28
+  country: Saudi Arabia And Bahrain
+  road_name: King Fahad Causeway
+  url_params:
+    url: https://en.wikipedia.org/wiki/King_Fahd_Causeway
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="mw-content-text"]/div[1]/table[2]/tbody/tr[21]/td
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 30
+  country: Vietnam
+  road_name: CAO TOC HA NOI - HAI PHONG
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/gia-ve-cao-toc-ha-noi-hai-phong/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 31
+  country: Vietnam
+  road_name: Da Nang - Quang Ngai expressway
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/thu-phi-cao-toc-da-nang-quang-ngai/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        class_1_table: 0
+        class_2_table: 1
+        class_3_table: 2
+        class_4_table: 3
+  loader_params:
+    ext: json
+    type: json
+- id: 32
+  country: Vietnam
+  road_name: Quang Ngai toll station
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/tram-thu-phi-quang-ngai/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 33
+  country: UAE
+  road_name: Darb
+  url_params:
+    url: https://itc.gov.ae/en/darb-fees
+    request_type: GET
+  extractor_params:
+    type: soup
+    kwargs:
+      xpath: //*[@id="fees"]/div[2]
+  transformer_params:
+    type: soup
+  loader_params:
+    type: json
+    ext: json
+- id: 35
+  country: Vietnam
+  road_name: Bac-Giang-Lang-Son-Expressway
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/phi-cao-toc-bac-giang-lang-son/#:~:text=Ph%C3%AD%20cao%20t%E1%BB%91c%20B%E1%BA%AFc%20Giang%20%E2%80%93%20L%E1%BA%A1ng%20S%C6%A1n%20hi%E1%BB%87n%20c%C3%B3%20m%E1%BB%A9c,theo%20lo%E1%BA%A1i%20nh%C3%B3m%20ph%C6%B0%C6%A1ng%20ti%E1%BB%87n.
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 36
+  country: Vietnam
+  road_name: Ha Long - Van Don
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/bang-phi-cao-toc-van-don/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 37
+  country: Vietnam
+  road_name: Muc phi cao toc Trung Luong - My Thuan
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/phi-cao-toc-trung-luong-my-thuan/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 38
+  country: Vietnam
+  road_name: Phap-Van-Cau-Gie
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/bieu-muc-thu-phi-cao-toc-phap-van-cau-gie/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 40
+  country: Vietnam
+  road_name: TP-Expressway
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/phi-cao-toc-dau-giay/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        class_1_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 41
+  country: Vietnam
+  road_name: Noi-Bai-Lao-Cai
+  url_params:
+    url: https://epass-vdtc.com.vn/tu-van/phi-cao-toc-bac-giang-lang-son/#:~:text=Ph%C3%AD%20cao%20t%E1%BB%91c%20B%E1%BA%AFc%20Giang%20%E2%80%93%20L%E1%BA%A1ng%20S%C6%A1n%20hi%E1%BB%87n%20c%C3%B3%20m%E1%BB%A9c,theo%20lo%E1%BA%A1i%20nh%C3%B3m%20ph%C6%B0%C6%A1ng%20ti%E1%BB%87n.
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        class_1_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 42
+  country: Kazakhstan
+  road_name: astana-shchuchinsk
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "АСТАНА-ЩУЧИНСК.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 43
+  country: Kazakhstan
+  road_name: astana-temirtau
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "АСТАНА-ТЕМИРТАУ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 44
+  country: Kazakhstan
+  road_name: almaty-konaev
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "АЛМАТЫ-КОНАЕВ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 45
+  country: Kazakhstan
+  road_name: almaty-korgas
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "АЛМАТЫ-ХОРГОС.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 46
+  country: Kazakhstan
+  road_name: konaev-taldykorgan
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ҚОНАЕВ-ТАЛДЫКОРГАН.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 47
+  country: Kazakhstan
+  road_name: astana-pavlodar
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "АСТАНА-ПАВЛОДАР.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 48
+  country: Kazakhstan
+  road_name: pavlodar-semey-kalbatau
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ПАВЛОДАР-СЕМЕЙ-КАЛБАТАУ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 49
+  country: Kazakhstan
+  road_name: beineu-akzhigit
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "БЕЙНЕУ-АКЖИГИТ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 50
+  country: Kazakhstan
+  road_name: ural-to-samara
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "УРАЛЬСК-САМАРА.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 51
+  country: Kazakhstan
+  road_name: pavlodar-ombyga
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ПАВЛОДАР-ГР.РФ (ОМСК).png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 52
+  country: Kazakhstan
+  road_name: kokshetau-petropavl
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "Кокшетау-Петропопавл.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 53
+  country: Kazakhstan
+  road_name: taraz-kainar
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ТАРАЗ-КАЙНАР.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 54
+  country: Kazakhstan
+  road_name: in-shymkent-kyzylor
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ШЫМКЕНТ-КЫЗЫЛОРДА.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 55
+  country: Kazakhstan
+  road_name: shymkent-taraz
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ШЫМКЕНТ-ТАРАЗ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 56
+  country: Kazakhstan
+  road_name: shymkent-uzbekistan-shek
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ШЫМКЕНТ-ГР.УЗБЕКИСТАНА.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 57
+  country: Kazakhstan
+  road_name: shchuchinsk-kokshetau
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "ЩУЧИНСК-КОКШЕТАУ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 58
+  country: Kazakhstan
+  road_name: ural-to-saratov
+  url_params:
+    url: https://kz.qaj.kz/tollroads/
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[contains(@href, "УРАЛЬСК-САРАТОВ.png")]
+      slug: https://kz.qaj.kz
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 60
+  country: Singapore
+  road_name: one motoring
+  url_params:
+    url: https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/ERP/ERP.html
+    request_type: GET
+  extractor_params:
+    type: pdf
+    kwargs:
+      xpath: //a[normalize-space(translate(text(), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz')) = "passenger cars/ lights goods vehicles/ taxis"]
+      slug: https://onemotoring.lta.gov.sg/
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: pdf
+    ext: pdf
+- id: 79
+  country: Vietnam
+  road_name: Dak Lak (weblinks)
+  url_params:
+    url: https://giaothongso.com.vn/tram-thu-phi-dak-lak/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 80
+  country: Vietnam
+  road_name: TL 353 (weblinks)
+  url_params:
+    url: https://giaothongso.com.vn/gia-ve-cao-toc-ha-noi-hai-phong/#3-5-nut-giao-duong-kinh-duong-tinh-353-quan-duong-kinh-thanh-pho-hai-phong
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 81
+  country: Vietnam
+  road_name: Binh Dinh (weblinks)
+  url_params:
+    url: https://giaothongso.com.vn/gia-ve-cac-tram-thu-phi-binh-dinh-gia-tu-35-000-vnd/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 2
+  loader_params:
+    ext: json
+    type: json
+- id: 82
+  country: Vietnam
+  road_name: Nam Binh Dinh (weblinks)
+  url_params:
+    url: https://giaothongso.com.vn/gia-ve-cac-tram-thu-phi-binh-dinh-gia-tu-35-000-vnd/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 3
+  loader_params:
+    ext: json
+    type: json
+- id: 83
+  country: Vietnam
+  road_name: Hanoi–Lang Son (weblinks)
+  url_params:
+    url: https://giaothongso.com.vn/phi-duong-cao-toc-ha-noi-lang-son/
+    request_type: GET
+    kwargs:
+      verify: False
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 1000
+  country: Vietnam
+  road_name: Tram DakSong
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-01-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1001
+  country: Vietnam
+  road_name: Tram Cai Chanh
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-39-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1002
+  country: Vietnam
+  road_name: Tram Nam Cau Gie
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-02-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1003
+  country: Vietnam
+  road_name: Tram Ca Na
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-22-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1004
+  country: Vietnam
+  road_name: Tram Hoa Lac - Hoa Binh
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-04-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1005
+  country: Vietnam
+  road_name: Tram Xuan Mai – Hoa Binh
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-56-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1006
+  country: Vietnam
+  road_name: Tram Ea Dar - Dak Lak
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-07-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1007
+  country: Vietnam
+  road_name: Tram Khanh Hoa - Ninh Xuan
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-42-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1008
+  country: Vietnam
+  road_name: Tram Co Chien
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-41-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1009
+  country: Vietnam
+  road_name: Tram Rach Mieu
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-26-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1010
+  country: Vietnam
+  road_name: Tram Lien Dam
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-09-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1011
+  country: Vietnam
+  road_name: Tram So 2 - QL14
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-38-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1012
+  country: Vietnam
+  road_name: Tram T1 - QL91
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-60-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1013
+  country: Vietnam
+  road_name: Tram Trang Bom
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-03-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1014
+  country: Vietnam
+  road_name: Tram Song Phan
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-18-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1015
+  country: Vietnam
+  road_name: Tram Cau Van Lang
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-40-4.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1016
+  country: Vietnam
+  road_name: Tram Bac Thang Long - Noi Bai
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-54-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1017
+  country: Vietnam
+  road_name: Tram Bac Ninh - Hai Duong
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-50-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1018
+  country: Vietnam
+  road_name: Tram Km55 - QL19 (Tram KM49+550 - Binh Dinh)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-47-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1019
+  country: Vietnam
+  road_name: Tram Km124+720 - QL19 (Tram Tai Km124+720 - Gia Lai)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-15-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1020
+  country: Vietnam
+  road_name: Tram Thai Nguyen - Cho Moi
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-37-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1021
+  country: Vietnam
+  road_name: Tram Thanh Luong
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-08-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1022
+  country: Vietnam
+  road_name: Tram Tan Lap
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-35-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1023
+  country: Vietnam
+  road_name: Tram Ham Cu Mong
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-33-4.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1024
+  country: Vietnam
+  road_name: Tram Ham Deo Ca
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-31-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1025
+  country: Vietnam
+  road_name: Tram Thuan Phu
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-55-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1026
+  country: Vietnam
+  road_name: Tram Bu Nho
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-36-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1027
+  country: Vietnam
+  road_name: Tram Cau Bach Dang
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-34-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1028
+  country: Vietnam
+  road_name: Tram An Dan (Ban Thach)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-30-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1029
+  country: Vietnam
+  road_name: Tram Ninh Loc
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-33-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1030
+  country: Vietnam
+  road_name: Tram Cao Toc Bac Giang - Lang Son (Tram104)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-27-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1031
+  country: Vietnam
+  road_name: Tram Cao Toc Bac Giang - Lang Son (Tram37)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-28-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1032
+  country: Vietnam
+  road_name: Tram Cao Toc Bac Giang - Lang Son (Tram242)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-29-2.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1033
+  country: Vietnam
+  road_name: Tram Cao Toc Bac Giang - Lang Son (Tram279)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-64-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1034
+  country: Vietnam
+  road_name: Tram Cao Toc Bac Giang - Lang Son (Tram45)
+  url_params:
+    url: https://giaothongso.com.vn/bieu-muc-thu-phi-su-dung-duong-bo-tai-tram-bot-do-vdtc-van-hanh
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@data-src, "vdtc-gia-ve-65-3.png")]
+      attrs: data-src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1050
+  country: Philippines
+  road_name: SCTEX - Class 1
+  url_params:
+    url: https://nlex.com.ph/toll-table/
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Website_Class-1-scaled.jpg")]
+      attrs: src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1051
+  country: Philippines
+  road_name: SCTEX - Class 2
+  url_params:
+    url: https://nlex.com.ph/toll-table/
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Website_Class-2-scaled.jpg")]
+      attrs: src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1052
+  country: Philippines
+  road_name: SCTEX - Class 3
+  url_params:
+    url: https://nlex.com.ph/toll-table/
+    request_type: GET
+    kwargs:
+      verify: False
+      selenium: True
+  extractor_params:
+    type: image
+    kwargs:
+      xpath: //img[contains(@src, "Website_Class-3-scaled.jpg")]
+      attrs: src
+  transformer_params:
+    type: pdf
+  loader_params:
+    type: image
+    ext: png
+- id: 1053
+  country: Philippines
+  road_name: Cavitex
+  url_params:
+    url: https://www.cavitex.ph/toll-rates/
+    request_type: GET
+    kwargs:
+      selenium: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 0
+  loader_params:
+    ext: json
+    type: json
+- id: 1054
+  country: Philippines
+  road_name: Naiax
+  url_params:
+    url: https://en.wikipedia.org/wiki/NAIA_Expressway
+    request_type: GET
+    kwargs:
+      selenium: false
+  extractor_params:
+    type: dataframe
+  transformer_params:
+    type: dataframe
+    kwargs:
+      table_info:
+        rate_table: 4
+  loader_params:
+    ext: json
+    type: json
